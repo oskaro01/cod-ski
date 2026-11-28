@@ -17,6 +17,14 @@ Pause after every step or research unit above. 0.2, 0.3 and 1B research at most 
 
 For a quick check of your own 15 products, use the self-contained [15-product light inquiry screen](<./[prod]uct [res]earch procedure/GCC-15-Product-Quick-Inquiry-Screen.md>): attach that one file plus your list, then reply CONTINUE for batches of three. It checks ten dependency areas to decide INQUIRE / CLARIFY / SKIP, not SAMPLE. Choose it instead of the longer 15-product staged screen when a supplier-inquiry shortlist is the goal; do not run both automatically. Its next action can be a user-authorized quotation request before any sample approval.
 
+### Practical sourcing-first route
+
+`Interesting product/problem > quick market check > supplier-role and MOQ pre-check > user-authorized targeted inquiry > select a viable candidate for Individual Prompt 2 > Stage 3 sample validation > controlled pilot`
+
+Use the light screen for the first checks, not as another mandatory stage after every existing route. Provide your affordable opening quantity and total cash limit when known. Prefer suitable existing-stock/standard-product supply before customization. Check whether the actual seller supplies resellers, whether the MOQ fits and what delivery would add; a retailer/business account is not automatically a wholesale route. Record refusals against the specific supplier/offer, not as weak market demand. Unknown limits or quotes remain questions; direct user-selected Prompt 2 entry still works, and no agent may contact suppliers or spend without authorization. Information requests are not sample approval.
+
+Keep all original sheet headers. Inside Product Cost (USD), use `Retail: ...; Supplier: ...; Landed: ...`. Retail is the observed price at the original or verified same-product page; Supplier is our exact buying-price evidence, with comparable OEM offers separately labelled; Landed is a supported total, labelled estimate or UNKNOWN. Preserve sources, dates, quantity/currency and inclusion bases. A missing wholesale quote must not erase a captured retail price, and retail must not silently become the model's procurement input. Competitor Selling Price (USD) remains separately identified competing offers. Existing rows/history are not rewritten automatically.
+
 | Use after | Open this entry prompt | Work per response |
 |---|---|---|
 | Stage 0.1 discovery | [Connected 0.2 to 0.3](<./[prod]uct [res]earch procedure/GCC-Connected-0.2-to-0.3.md>) | One evidence unit of up to 2, or one group decision step, per `CONTINUE` |

@@ -10,7 +10,9 @@ Do not recommend inventory from supplier photos, marketplace reviews, or a high 
 
 ## Stage 3 entry gate
 
-Complete this checklist before contacting suppliers:
+Complete this checklist before beginning Stage 3 supplier/sample validation:
+
+Non-binding requests for resale eligibility, MOQ, written prices, shipping or documents may occur earlier, with explicit user authorization, to close screening/Prompt 2 gaps. Reuse those responses here; they do not grant SAMPLE or clear any entry, payment, physical-test or pilot gate. This file's SAMPLE entry requirement does not prohibit earlier information requests. Contact permission never authorizes an order, deposit or other commitment.
 
 - [ ] Stage 2 individual product export is complete.
 - [ ] Stage 2 detailed evidence report is complete.
@@ -44,7 +46,7 @@ If any critical item is missing, mark the product **RESEARCH MORE** instead of m
 
 ## 2. Supplier shortlist
 
-Contact at least three plausible suppliers when the category and budget make that practical. Use exact product links and identify whether each supplier is an exact match, a comparable product, or only a discovery lead.
+With explicit user authorization, contact at least three plausible suppliers when the category and budget make that practical; reuse earlier valid quotes instead of repeating outreach. Use exact product links and identify whether each supplier is an exact match, a comparable product, or only a discovery lead. Retain seller role, resale/authorization basis and opening MOQ/cash-limit fit in the existing supplier record. A sample offer is not a production quote; a rejected route is not evidence of weak demand or permission to change product identity.
 
 | Supplier | Direct product URL | Match status | MOQ | Sample price | Unit price | Lead time | Shipping to target country | Documents | Status |
 |---|---|---|---:|---:|---:|---|---|---|---|
@@ -171,6 +173,8 @@ The production batch must match the approved golden sample in the attributes tha
 ## 6. Updated unit economics
 
 Replace Stage 2 estimates with supplier and sample evidence.
+
+Carry the upstream Retail reference, Supplier purchase price and Landed cost/status separately. Retail/competitor prices are market references, not automatically our procurement input. Calculate production landed cost from applicable sourced components or labelled estimates; missing components remain UNKNOWN, not zero or a supplier-price substitute. Preserve the dated prior model and record each changed input, source and reason before recalculating; formatting cannot make an estimate verified. Keep any existing export headers and mixed-text cost cells out of numerical formulas.
 
 ```text
 Calculation basis = per unit or per customer order; state which one is used.

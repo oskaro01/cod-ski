@@ -284,6 +284,8 @@ Label the supplier **exact match**, **comparable**, **discovery lead**,
 or **not found**. A category or search page is a discovery lead, not a
 verified supplier.
 
+Within this existing sourcing pass, distinguish retailer, distributor, wholesaler, trading company and manufacturer; record resale eligibility, stock/sample route and visible MOQ against any supplied opening quantity/cash limit. A retail page or business account is not proof of wholesale terms. A dated refusal or unaffordable firm MOQ closes that route, not the category's demand case. Missing quotes/limits remain inquiry dependencies; do not add contact, query quotas or a new approval gate.
+
 ### D. UGC and creative signal
 
 Check TikTok, Instagram Reels, Snapchat Spotlight, YouTube Shorts,
@@ -448,6 +450,8 @@ Use exactly these 11 columns. Preserve the original Product IDs and
 direct URLs. Use `NOT VERIFIED`, `DISCOVERY LEAD`, `NOT CAPTURED`,
 `HISTORICAL`, `Pending verification`, or `UNPROCESSED: reason` where
 necessary.
+
+Keep the Product Cost (USD) header unchanged and use labelled values inside its cell: `Retail: [original/same-product page price/status]; Supplier: [exact purchase price/status; separate comparable OEM offer if captured]; Landed: [supported total, labelled estimate or UNKNOWN]`. Keep source IDs, dates, unit/pack/MOQ, currency/conversion and included/excluded costs in the existing records/Notes. A missing wholesale quote must not erase a captured retail price. Advertised or inaccessible offers retain their original evidence limits. Do not silently use retail, comparable OEM prices or affordability ceilings as the selected procurement input; the preliminary spread still needs an identified supplier offer and matching basis. Mark each unavailable component separately; add no columns or new export-time research.
 
 Keep Notes concise using the following labels. Use one short sentence
 per label and omit a label only when it is genuinely not applicable:

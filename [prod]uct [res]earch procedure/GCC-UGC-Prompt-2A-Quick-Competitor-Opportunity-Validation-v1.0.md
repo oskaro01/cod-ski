@@ -248,6 +248,8 @@ Do not perform a full supplier search. Do not require three suppliers.
 Do not claim wholesale availability, authorization, MOQ, landed cost or
 profitability unless directly evidenced.
 
+In the existing quick fields, distinguish Retail reference, Supplier purchase price and Landed cost/status; a known retail price does not become UNKNOWN because a quote is missing. Check the visible seller role, resale route and MOQ against any supplied opening quantity/cash limit, preferring fitting standard stock before customization. Keep unknown terms as inquiry questions and refusals specific to that supplier/offer, not demand. Do not silently substitute a comparable OEM, invent a landed total, add research depth or contact suppliers without user authorization.
+
 Do not calculate full contribution, CAC, ROAS, break-even economics,
 shipping, customs or VAT. Record important unknowns for Prompt 2.
 

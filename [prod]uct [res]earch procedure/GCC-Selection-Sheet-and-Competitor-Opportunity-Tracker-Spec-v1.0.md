@@ -45,6 +45,8 @@ Preserve all existing workbook columns, formulas, source references,
 scores, decisions and history. Add the required fields without silently
 changing the meaning of existing fields.
 
+For authorized 1B/Prompt 2 row exports, retain Product Cost (USD) and every other existing header. Its text distinguishes `Retail: ...; Supplier: ...; Landed: ...`, with source/date, exact/comparable, quantity, currency and estimate/quote basis retained. Unknown wholesale/landed values must not erase an observed retail reference. Keep numerical procurement/landed components separate in the calculation records; never feed the mixed text or retail reference silently into cost formulas. Apply this clarification only in an authorized update, preserving previous values/meaning and migration history; do not rewrite old workbooks automatically or add price columns.
+
 If an existing column is labelled `Product / Source URL`, rename it to
 `Direct Product URL` only when it is being used to store the candidate’s
 actual product page. Keep the discovery source separately in the

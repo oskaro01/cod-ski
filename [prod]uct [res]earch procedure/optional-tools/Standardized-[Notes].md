@@ -18,7 +18,7 @@ Target 180-240 words; maximum 280 words excluding URL strings. Use these labels 
 
 - PRODUCT: Product ID, exact variant, target country and material compatibility/specification limits.
 - EVIDENCE: Strongest marketplace, supplier and UGC findings. Include dates, currencies and exact/comparable/category relevance where they affect interpretation. Include app, refill or competitor details here only when relevant.
-- ECONOMICS: Landed-cost status, base-case contribution, CAC assumption and break-even measures when actually established; otherwise state the key unknown. Distinguish quoted costs, estimates and verified costs.
+- ECONOMICS: Keep Retail reference, Supplier purchase price and Landed cost/status separate. Include base-case contribution, CAC assumption and break-even measures when actually established; otherwise state the key unknown. Distinguish exact/comparable offers, quoted/advertised prices, estimates and verified costs; retail and affordability targets are not wholesale quotations.
 - DEMAND / SCORE: Qualitative traction ENCOURAGING / MIXED / WEAK / UNASSESSABLE with supporting facts, current/historical and country/model scope, HIGH/MEDIUM/LOW evidence confidence, UAE validation/next check, commercial points with their /80 or assessed-weight denominator, overall confidence and separate core coverage. Include the assessment date. Do not assign demand points or redistribute its retired weight. Label marketplace-associated/global evidence honestly; missing UGC is not a demand penalty. Preserve historical scores/denominators; if only an old index exists, label it historical and the current traction NOT REASSESSED. Formatting never converts scores, creates a traction verdict or upgrades a decision.
 
 - PROMISING: Up to three specific supported reasons.
@@ -37,5 +37,7 @@ Default output is one copy-ready Notes cell only, with no report or introduction
 ```
 
 Update only fields changed by supported new evidence. Preserve unaffected values, identity, original/current URLs and important competitor/supplier/UGC links. Keep historical values and change reasons in the supplied evidence/change record; do not silently overwrite a contradiction. Do not add columns, reconstruct missing old cells or invent currency conversions. If the row is absent, return Notes only and identify that dependency.
+
+For an authorized row export/update, retain the Product Cost (USD) header and label its contents `Retail: [original/same-product page price/status]; Supplier: [exact price/status; separate comparable offer if captured]; Landed: [supported amount, labelled estimate or UNKNOWN]`. Use only supplied records, with source/date and quantity/currency/cost bases recoverable. A missing quote does not erase a known retail reference; each unknown remains separate. Do not silently change procurement inputs, upgrade verification/decisions or rewrite historical rows merely to introduce the labels.
 
 Return text for review. This prompt does not instruct an external spreadsheet write.

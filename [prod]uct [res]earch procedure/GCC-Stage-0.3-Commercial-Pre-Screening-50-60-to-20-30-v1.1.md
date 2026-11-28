@@ -281,6 +281,7 @@ one regional marketplace listing.
 
 Capture raw, visible or clearly labelled estimated inputs:
 
+- Original/same-product page retail reference price and currency, separate from competing offers.
 - GCC competitor selling prices and currency.
 - Supplier product prices and currency.
 - MOQ and price breaks.
@@ -303,6 +304,8 @@ source/date used for any conversion.
 This spread is not profit. Do not claim a product is profitable based on
 this calculation. Do not present guessed freight, duties, VAT, platform
 fees or advertising costs as verified quotes.
+
+Keep Retail reference, Supplier purchase price and Landed cost/status distinct in the existing records/output cells. A missing wholesale quote must not erase a captured retail price. Landed cost remains UNKNOWN or a labelled component-based estimate when unsupported; never substitute retail, a mismatched OEM offer or a buying-cost ceiling as procurement cost. Carry source/date, match, quantity/MOQ and cost-inclusion basis; add no columns or detailed economic model.
 
 ### D. Competition and differentiation — 10 points
 
@@ -330,6 +333,8 @@ limitations.
 
 A supplier search page or profile is a discovery lead, not a verified
 direct product listing. Do not approve a supplier in this stage.
+
+Use a business-model-appropriate route: branded resale needs a brand/distributor/reseller supply inquiry; private label needs a separately identified specification-matched offer. Record seller role and visible resale/MOQ terms against any supplied opening quantity/cash limit. Prefer fitting standard stock before customization. A retailer/business account alone is not wholesale evidence; a refusal or unaffordable firm MOQ concerns that route, not demand for the category. Missing quotes/limits remain dependencies, not automatic rejection. Reuse this feasibility pass; do not contact suppliers without user authorization or add a new research step.
 
 ### F. UGC and creative potential — 10 points
 

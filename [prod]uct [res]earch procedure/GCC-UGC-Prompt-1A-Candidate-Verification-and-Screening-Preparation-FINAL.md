@@ -336,6 +336,8 @@ Do not treat a supplier category page or search page as a verified
 supplier listing. Mark it `DISCOVERY LEAD` until the direct product page
 is found.
 
+Carry the existing seller role, resale route, MOQ/opening-budget fit and any dated refusal into the compact source/handoff record. Do not equate a retail listing with wholesale supply or a comparable OEM with the branded model. Missing terms remain inquiry gaps; preparation does not require a confirmed quote, contact suppliers or authorize payment.
+
 ### UGC and creator evidence
 
 - One relevant creator demonstration when available; add a second only
@@ -359,15 +361,18 @@ into risks.
 
 Collect visible inputs only and keep them as raw inputs:
 
+- Original/same-product page retail reference price and original currency.
 - Supplier product cost and original currency.
 - Competitor selling price and original currency.
 - Exchange-rate source and conversion date for USD fields.
 - One-line shipping, MOQ, packaging, duty, VAT, fulfilment, and fee
   signals when visible.
-- Unknown costs that Prompt 1B must model.
+- Unknown costs that Prompt 1B must check or disclose.
+
+Keep already captured Retail, Supplier and Landed amounts/statuses separate in the existing evidence pack, with source/date, match and quantity/cost basis. Unknown supplier/landed costs must not erase a known retail reference; do not invent missing totals, add columns or demand landed-cost calculations here.
 
 Do not calculate final contribution, break-even CAC, or break-even ROAS
-here. Prompt 1B performs the full unit-economic model.
+here. Prompt 1B performs preliminary screening only; the full model belongs to Individual Prompt 2.
 
 ### Risk and unresolved-question register
 

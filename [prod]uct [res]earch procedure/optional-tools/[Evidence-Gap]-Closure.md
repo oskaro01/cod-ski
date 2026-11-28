@@ -50,7 +50,7 @@ Show original versus revised decision, affected scores, methodology version, con
 
 Apply the actual Stage 3 entry requirements: complete dossier/export; no failed critical safety/compliance gate; plausible base-case contribution; defined country, channel, fulfilment model and test budget; exact variant; written sample test criteria. Record PASS/FAIL/PENDING with an evidence reference for each check. Do not mark an unresolved critical issue PASS merely because no failure was found.
 
-State the next action. Only SAMPLE with satisfied entry requirements proceeds to Stage 3. Stage 3 conducts supplier outreach, payment verification, sample testing and later pilot/shipment approvals.
+State the next action. Only SAMPLE with satisfied entry requirements proceeds to Stage 3 supplier/sample validation, payment checks, physical tests and later pilot/shipment approvals. Non-binding supplier information requests may occur earlier with explicit user authorization to close quote/document gaps; they do not approve a transaction or relax any SAMPLE gate.
 
 ### D. Checkpoint
 

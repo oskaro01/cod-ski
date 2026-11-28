@@ -171,6 +171,8 @@ Collect:
 - Customs and duties.
 - Other operational costs.
 
+Keep upstream Retail reference, Supplier purchase price and Landed cost/status distinct. Actual contribution uses sourced actual procurement/landed components, not a retail reference or a mixed-text Product Cost cell; missing actual costs remain missing and labelled estimates remain estimates. Reconcile packaging, duty, freight and other inclusions so components already inside landed cost are not deducted again. Preserve the prior dated basis and record actual cost changes with their evidence.
+
 ### Data availability rule
 
 Do not assume that all these datasets exist.
