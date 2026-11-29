@@ -1,5 +1,12 @@
 # Product Research Prompt Input Guide
 
+## Choose Your Entry Route
+
+- To discover new products from customer problems, use [Organic-First Product Discovery](<./[prod]uct [res]earch procedure/GCC-Organic-First-Product-Discovery.md>) on its own. Attach that file and any budget, preferences or exclusion history; no supplied product list is required. It runs DISCOVER (up to five leads) > CHECK (up to two per reply) > REPORT (one strongest prospect), pausing for CONTINUE. Later supplier replies use REASSESS [opportunity ID].
+- To evaluate a list you already have, use the [15-product Quick Inquiry Screen](<./[prod]uct [res]earch procedure/GCC-15-Product-Quick-Inquiry-Screen.md>) instead. Do not automatically run both entry routes.
+
+The organic route's Level 1 means inquiry-qualified; Level 2 means supplier-supported commercial terms justify priority for deep research, not proven profit or sample approval. After user selection, pass the actual product URL, evidence and supplier replies/gaps into Individual Prompt 2. Level 1 can enter earlier through explicit user approval; no prior 1B YES is invented. The broader discovery pipeline below remains another available route.
+
 ## Quick Workflow
 
 ```text
@@ -48,6 +55,8 @@ The original stage files remain the methodology and can still be run separately 
 
 The 15-product staged prompt, both connected workflows, standalone 0.2/0.3/1B and individual Prompt 2 include the same saved-state rules. These rules are inside the prompts; there is no additional methodology file to attach.
 
+Organic-First Discovery uses a small versioned JSON record with Products, Sources and Progress, or complete portable unit exports when file tools are unavailable. Its checkpoints preserve all considered leads and full source records, not just the final prospect. Reattach the latest record when resuming or moving chats; the new prompt is self-contained and needs no extra methodology attachment.
+
 When file tools are available, the agent creates a versioned `research-state-[RUN_ID]-vNNN.xlsx` with three sheets:
 
 - `Products`: actual findings, identities/URLs, comparisons, calculations, decisions and their revision history.
@@ -72,6 +81,7 @@ Prompt 2's supporting modules return changes to the main controller, which is th
 
 | Stage or Prompt | Input per Run | Main Purpose |
 |---|---:|---|
+| Organic-First Discovery | Preferences/history, not a required product list; up to 5 new leads, CHECK up to 2 per reply, final report for 1 | Discover through organic problems, GCC buying evidence and a practical supply route; later reassess supplier responses |
 | Stage 0.1 - Raw Discovery | Up to 15 new products | Discover raw product opportunities; build toward a cumulative list of 100 |
 | Stage 0.2 - Quality Filtering | Up to 5 in the group; research up to 2 per response | Collect quality evidence, then score and route the group |
 | Stage 0.3 - Commercial Pre-Screening | Up to 5 in the group; research up to 2 per response | Market evidence, feasibility evidence, then group scoring and selection |
