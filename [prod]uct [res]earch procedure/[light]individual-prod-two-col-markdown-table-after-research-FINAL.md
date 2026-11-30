@@ -630,7 +630,7 @@ documents before payment from physical testing after receipt. State any
 critical gate FAIL/PENDING and the exact next step. Refer to the dossier
 for additional actions; do not hide a blocker to meet the limit.
 
-For an OEM opportunity, PRODUCT distinguishes the retail reference from the intended sourcing model/selection status. Within PROMISING include a short `Sourcing opportunity:` statement naming up to two relevant leads/source IDs, quote status and any proposed useful improvement; untested value remains PROPOSED. COLLECT names the next quote/specification/sample check. Reuse existing findings within the same Notes limit and labels; do not add a supplier dossier or treat a lead as approval.
+For an OEM opportunity, PRODUCT distinguishes the retail reference from the intended sourcing model/selection status. Within PROMISING include a short `POTENTIAL SOURCING OPPORTUNITIES:` statement naming up to two relevant leads/source IDs, quote status and any proposed useful improvement; untested value remains PROPOSED. COLLECT names the next quote/specification/sample check. Reuse existing findings within the same Notes limit and labels; do not add a supplier dossier or treat a lead as approval.
 
 Use the Standardized Notes module at P2-8 and for later formatting updates, with the same labels. Reuse the same Notes text in both exports; do not invent extra research merely to fill a Notes heading.
 
