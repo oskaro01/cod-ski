@@ -1,7 +1,7 @@
 # Prompt 2: Individual Product Deep Research and Sheet Update
 
-**Version:** 1.8
-**Revises:** v1.7; separates the retail reference from an approved OEM/private-label sourcing route, revalidates affected findings without automatic Prompt 2A loops, and records sourcing opportunities in Notes. Qualitative traction, the four commercial weights totalling 80, detailed deliverables, staged execution and sample-risk safeguards remain unchanged.
+**Version:** 1.9
+**Revises:** v1.8; requires lossless content parity between vertical and horizontal exports, including direct URLs, identical Notes and read-back validation of downloadable sheets. OEM/reference separation, qualitative traction, the four commercial weights totalling 80, detailed deliverables, staged execution and sample-risk safeguards remain unchanged.
 
 ## Purpose
 
@@ -583,7 +583,7 @@ once in the dossier, reuse its ID, and retain important direct links in exports.
 
 ## Output B: vertical two-column export
 
-At P2-8, reopen the latest validated state or supplied portable stage/source records and confirm the supported P2-7 decision before producing exactly one table for the individual product. Preserve all detailed findings and calculation inputs in state; the compact export does not replace them:
+At P2-8, reopen the latest validated state or supplied portable stage/source records and confirm the supported P2-7 decision before producing exactly one vertical table for the individual product. Build the export field values once, retain them in the existing state/portable export and reuse them unchanged in Output C under the parity contract below. Preserve all detailed findings and calculation inputs in state; the tables do not replace them:
 
 | Column                         | Information to enter                                                                |
 |--------------------------------|-------------------------------------------------------------------------------------|
@@ -629,7 +629,8 @@ Use the Standardized Notes module at P2-8 and for later formatting updates, with
 ## Output C: horizontal update row for the original sheet
 
 At P2-8, also provide one horizontal Markdown row using the original 11-column
-sheet format:
+sheet format. This is the main working-sheet view, not an abbreviated export.
+The template defines the columns only; populate it with the actual shared field values:
 
 ``` text
 | Product Name | Category | Competitor/Product Link | Supplier Link | Product Cost (USD) | Competitor Selling Price (USD) | UGC Video/Post Link | UGC Views / Engagement | Trend / Demand | Research Decision | Notes |
@@ -637,9 +638,20 @@ sheet format:
 | P-000 - Product name |  |  |  |  |  |  |  |  | SAMPLE / RESEARCH MORE / HOLD / DROP |  |
 ```
 
-Use the same Product ID and sources as the dossier. The horizontal row
-is the compact update for the original 25-product sheet; the vertical
-table and dossier preserve the deeper research.
+### Mandatory content parity between Outputs B and C
+
+The horizontal 11-column table must be a direct rearrangement of the vertical two-column table, not a summarized or abbreviated version. The horizontal format changes orientation only, not informational depth.
+
+- Preserve 100% of the content in all 11 corresponding fields. Do not shorten, summarize, omit or rewrite any corresponding cell, including product identity and the approved OEM/reference distinction.
+- Map the complete Output B `Product ID / Name` value unchanged to Output C `Product Name`. The other ten corresponding fields use their identical column names. Keep the original eleven horizontal headers; do not add a Product ID or entry-route column.
+- Preserve all direct URLs, prices, specifications, evidence references, verification statuses, confidence labels and limitations. Source IDs may accompany direct URLs, never replace them. Do not use placeholders such as "See above."
+- Include the complete, identical standardized Notes in both tables. Generate it once; do not independently rewrite it for either orientation.
+- Apply this requirement to both chat-visible tables and downloadable spreadsheet exports. Render both orientations from the same saved field values, not separately generated summaries. Only markup escaping needed to display the unchanged content is allowed.
+- Before publishing, compare all 11 corresponding cell values against the shared record and fix every mismatch. For downloadable sheets, reopen the written file and read back both orientations; compare their actual cell text, including direct URLs and full Notes, not just displayed hyperlink labels or intended writes. Never claim parity or validated export status without the check. If validation cannot be completed, report EXPORT VALIDATION PENDING rather than presenting an unchecked file as complete.
+
+The separate `Original Screening / Entry Route` field in Output B is the only unmapped field because Output C has no dedicated column for it. Keep it in Output B and preserve its underlying record in the dossier/state; do not discard it or add a twelfth horizontal column.
+
+Keep the existing P2-8 response budget. If both lossless tables cannot fit, retain the shared values and publish labelled parts over paused responses, stating exactly which export/fields remain. Never shorten either table, including Output B, merely to meet the budget or manufacture parity. Do not mark P2-8 COMPLETE until both full exports and the required parity checks are finished.
 
 ## Handoff to Prompt 3
 
