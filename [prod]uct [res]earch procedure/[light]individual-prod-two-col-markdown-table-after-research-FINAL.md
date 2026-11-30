@@ -1,7 +1,7 @@
 # Prompt 2: Individual Product Deep Research and Sheet Update
 
-**Version:** 1.7
-**Revises:** v1.6; distinguishes sourced financial inputs from illustrative placeholders and uses conditional cost thresholds to guide missing-quote recovery. Qualitative traction, the four commercial weights totalling 80, detailed deliverables, staged execution and sample-risk safeguards remain unchanged.
+**Version:** 1.8
+**Revises:** v1.7; separates the retail reference from an approved OEM/private-label sourcing route, revalidates affected findings without automatic Prompt 2A loops, and records sourcing opportunities in Notes. Qualitative traction, the four commercial weights totalling 80, detailed deliverables, staged execution and sample-risk safeguards remain unchanged.
 
 ## Purpose
 
@@ -133,6 +133,7 @@ Collect or confirm:
 - Target GCC country or countries.
 - Sales channel.
 - Fulfilment model.
+- Intended sourcing model: branded resale, OEM/private label or UNDECIDED; identify whether the supplied product is the intended resale item or a retail reference for the opportunity.
 - Testing budget and target selling price.
 - The main question behind the original screening decision or approved Prompt 2A promotion, with the entry route recorded explicitly.
 
@@ -140,7 +141,7 @@ State assumptions when inputs are missing.
 
 At P2-1, resolve the target country from the input or prior record. If absent, state UAE as the provisional first research market and invite correction at the pause; do not imply all six countries were assessed. Missing channel, fulfilment, budget and tax status remain named dependencies, not invented business facts.
 
-Preserve Candidate ID if one exists and optional legacy Discovery ID if supplied. An approved Prompt 2A alternative may legitimately have neither; its new Product ID and opportunity record provide its provenance. Preserve Original Product URL exactly as received. If a recovery page for the same product is verified, update only Direct Product URL and record source, date and reason. Do not transfer scores, costs, reviews or conclusions from the parent product. Every alternative must pass the full research and existing decision gates independently.
+Preserve Candidate ID if one exists and optional legacy Discovery ID if supplied. An approved Prompt 2A alternative may legitimately have neither; its new Product ID and opportunity record provide its provenance. Preserve Original Product URL exactly as received. If a recovery page for the same product is verified, update only Direct Product URL and record source, date and reason. A separate opportunity must pass the full research and decision gates independently, without inheriting parent scores, costs or conclusions. Parent market sources may be reused only as explicitly labelled comparable evidence. Supplier options within the same opportunity follow the sourcing-scope rules below, not an automatic separate research cycle.
 
 ## Direct product identity and link eligibility gate
 
@@ -165,6 +166,14 @@ record the gate as FAIL, explain the missing direct page, and use `DROP`
 when the product cannot be established, or `HOLD` / `RESEARCH MORE` only
 when a specific temporary access dependency can be resolved. Do not
 assign or reuse a different Product ID to conceal an identity change.
+
+### Retail reference and intended sourcing model
+
+At P2-1, state the supplied product's role and intended sourcing model; UNDECIDED remains a dependency, not an assumed private-label plan. Preserve the reference Product ID/name and Original Product URL, with same-product Direct Product URL recoveries recorded under the rules above; never replace them with an OEM identity/URL. Link each OEM option through a distinct sourcing-offer record with its own supplier, model/variant, direct product URL, specification relationship and source IDs. A supplier option is not the branded reference or its confirmed manufacturer.
+
+Compare matched OEM options within P2-4 without running Prompt 2A for each supplier or requiring each factory model to have its own GCC reviews/UGC. Well-matched retail-reference evidence may support the opportunity, not the OEM's actual sales, quality or performance. Prompt 2A remains an optional assessment of a separate opportunity. If function, mechanism, compatibility, safety or customer proposition changes materially, reassess the affected evidence; if it is no longer a direct comparable, treat it as a separate opportunity rather than inheriting the reference's demand case.
+
+Obtain explicit user approval before changing branded resale to OEM/private label or selecting a different product for the intended offer. Record the selected sourcing-offer identity and approval without overwriting the reference. Reuse still-relevant market evidence, but mark affected P2-1 identity/scope, P2-4 specifications/supply, P2-5 economics/risks and dependent scores/decisions STALE until revalidated. A change discovered at P2-6 triggers targeted updates, not a full restart or merely an appended note. Final decisions, exports and Stage 3 handoff must name the intended sourced model/specification and reference relationship; an unselected model remains a dependency.
 
 ## Research tasks
 
@@ -220,6 +229,8 @@ Choose routes appropriate to the business model. For branded resale, prioritize 
 
 Compare competitor specifications against supplier specifications field
 by field. Mark each field **match**, **difference**, or **unknown**.
+
+For an OEM opportunity, record useful improvements linked to observed customer needs/complaints as PROPOSED, not proven benefits. Check supplier capability, sample availability, MOQ, tooling/customization cost, lead time and safety implications; unknowns become quote/test questions. Similar looks, extra features or a low headline price do not establish equivalence, usefulness or a viable sourcing route. Rank leads by specification fit, credibility and budget/logistics compatibility, not price/MOQ alone. Seek non-binding quotations only with user authorization; contact permission is not purchase permission.
 
 ### 4. UGC and demand research
 
@@ -332,6 +343,7 @@ assumption.
 Apply these rules within the existing economics tables and stage budget; do not add a separate report:
 
 - Confirm or explicitly assume the channel, sourcing/fulfilment model, order quantity, shipping payer and acquisition method. Do not silently impose single-unit orders, free delivery or paid acquisition on every product, or switch models merely to make the result positive.
+- Bind procurement inputs to the selected sourcing-offer model/specification, quantity and price basis. Use its actual quotation when available; otherwise retain the recorded advertised/estimated/UNKNOWN status under the rules below. Do not combine the cheapest OEM cost with the reference brand's selling price as a proven offer; justify the intended price and any improvement premium. A material offer/specification or quote change makes dependent economics STALE until recalculated.
 - For each material input, distinguish an actual quote/observed value, published benchmark, defensible estimate, ILLUSTRATIVE placeholder or UNKNOWN. Record its source/date and applicability; estimates need a rationale, range and verification action. A provider tariff is not a negotiated quote. No source means no claimed industry standard; do not reuse fixed supplier costs, CAC, failure/return probabilities or warranty reserves as universal defaults. Review complaint shares are not return/defect probabilities.
 - Keep unsupported actual inputs UNKNOWN in the saved record. Clearly labelled ILLUSTRATIVE what-if values may explore exposure, but cannot replace missing facts or establish a most-likely base. Retain all three scenarios; when critical inputs lack a defensible planning basis, label the table ILLUSTRATIVE - ACTUAL ECONOMICS UNVERIFIED. Do not choose either cautious or optimistic guesses to force a decision.
 - When a critical quote or acquisition cost is missing, first show one useful conditional affordability threshold using the available price and explicit operating assumptions: maximum landed/supplier cost at a stated CAC, or affordable CAC at a stated landed cost. Use the same quantity, return/write-off and tax basis as the scenarios. State what is held fixed and whether the target is break-even or a user-approved contribution buffer. Independently calculated cost and CAC maxima cannot both be spent at once. If the other inputs cannot support even a conditional threshold, report NOT CALCULABLE and name the next required input.
@@ -546,7 +558,7 @@ Publish these findings across the assigned P2-1 through P2-7 stages under the st
     findings.
 4.  Target customer, problem, and positioning opportunity.
 5.  GCC marketplace and competitor evidence.
-6.  Supplier comparison and exact-match analysis.
+6.  Supplier comparison and exact-match analysis, including retail-reference role, OEM sourcing possibilities, selected offer/approval and proposed improvements with quote/test dependencies when applicable.
 7.  Demand evidence: observed traction label/facts, current/historical and geographic/model scope, evidence confidence, UAE validation status/plan and separate creative support.
 8.  Creative hooks and demonstration concepts.
 9.  Conservative, base, and optimistic unit economics.
@@ -575,7 +587,7 @@ At P2-8, reopen the latest validated state or supplied portable stage/source rec
 
 | Column                         | Information to enter                                                                |
 |--------------------------------|-------------------------------------------------------------------------------------|
-| Product ID / Name              | Stable ID, complete product name, and meaningful variant or pack size               |
+| Product ID / Name              | Stable reference ID/name and variant/pack; identify any approved intended OEM offer/model separately without renaming the reference |
 | Category                       | Relevant category and subcategory                                                   |
 | Original Screening / Entry Route | Actual 1B, approved 2A, user-selected staged screening or direct user selection, with date and record reference |
 | Competitor/Product Link        | Immutable Original Product URL, current Direct Product URL and important GCC competitor links with country/date; show identical original/current URL once |
@@ -593,12 +605,12 @@ At P2-8, reopen the latest validated state or supplied portable stage/source rec
 Use the same Product Cost cell text in Outputs B/C, without extra columns or new research:
 
 - Retail: the observed selling price at the original product page or verified same-product recovery page, with source/date and unit/pack basis. Do not replace a captured retail price with UNKNOWN merely because wholesale terms are missing. Competitor Selling Price remains separately identified competing offers, not our proposed selling price.
-- Supplier: the exact-candidate wholesale/purchase price and recorded evidence status, or UNKNOWN / QUOTE REQUIRED. Append already captured comparable OEM offers separately with their match/status; they are alternative-sourcing evidence, not the branded candidate's cost or quality proof. An inspected advertised price is not a confirmed quotation; inaccessible/snippet-only offers remain UNVERIFIED.
-- Landed: a separate supported amount or explicitly labelled ESTIMATE with its component basis; otherwise UNKNOWN with the missing inbound components. A supplier unit price does not verify landed cost. Do not demand a single all-inclusive supplier quote, invent a total or treat missing components as zero.
+- Supplier: identify the purchase subject. For branded resale, give the exact branded candidate's wholesale/purchase price/status, or UNKNOWN / QUOTE REQUIRED. For an approved OEM route, give the selected OEM model/offer's own price/status, explicitly labelled OEM rather than branded wholesale. Keep other captured OEM options separately labelled as unselected leads; they are not the selected input or quality proof. An inspected advertised price is not a confirmed quotation; inaccessible/snippet-only offers remain UNVERIFIED.
+- Landed: a separate supported amount for the named purchase subject or explicitly labelled ESTIMATE with its component basis; otherwise UNKNOWN with the missing inbound components. A supplier unit price does not verify landed cost. Do not demand a single all-inclusive supplier quote, invent a total or treat missing components as zero.
 - Preserve each offer's supplier/source ID, specification match, MOQ/price tier, original currency, sourced conversion/date and shipping/tax inclusions in the existing records and concise Notes. Combine supplier prices only on a comparable specification, quantity and cost basis; otherwise list them separately. If USD conversion is unavailable, retain the captured original amount/currency and label conversion pending.
 - Keep illustrative buying targets and break-even ceilings separately labelled in economics/Notes, not as supplier offers. Never silently use the retail reference or a convenient OEM range endpoint as the numerical procurement input; retain the explicitly selected purchase route, product/offer and scenario basis. These labels do not establish profitability or SAMPLE readiness or change any approval gate.
 
-Cell structure: `Retail: [amount/status, source ID]; Supplier: [exact amount/status; comparable offer if captured, source ID]; Landed: [amount and basis/status].` Keep all three labels, mark each missing value separately, and reuse the existing evidence without inventing prices or new sourcing work. Store amounts/bases separately in state; this mixed text cell is not a numerical model input. Preserve prior exported values and change reasons in history; no automatic retrospective workbook rewrite.
+Cell structure: `Retail: [reference amount/status, source ID]; Supplier: [purchase subject/model and amount/status; unselected comparable offer if captured, source ID]; Landed: [purchase subject and amount/basis/status].` Keep all three labels, mark each missing value separately, and reuse the existing evidence without inventing prices or new sourcing work. Store amounts/bases separately in state; this mixed text cell is not a numerical model input. Preserve prior exported values and change reasons in history; no automatic retrospective workbook rewrite.
 
 Keep Notes at 180-240 words, maximum 280, using these labels in order:
 PRODUCT; EVIDENCE; ECONOMICS; DEMAND / SCORE; PROMISING; RISKS;
@@ -609,6 +621,8 @@ findings, risks and prioritized collection actions. Distinguish supplier
 documents before payment from physical testing after receipt. State any
 critical gate FAIL/PENDING and the exact next step. Refer to the dossier
 for additional actions; do not hide a blocker to meet the limit.
+
+For an OEM opportunity, PRODUCT distinguishes the retail reference from the intended sourcing model/selection status. Within PROMISING include a short `Sourcing opportunity:` statement naming up to two relevant leads/source IDs, quote status and any proposed useful improvement; untested value remains PROPOSED. COLLECT names the next quote/specification/sample check. Reuse existing findings within the same Notes limit and labels; do not add a supplier dossier or treat a lead as approval.
 
 Use the Standardized Notes module at P2-8 and for later formatting updates, with the same labels. Reuse the same Notes text in both exports; do not invent extra research merely to fill a Notes heading.
 
@@ -638,7 +652,7 @@ Pass forward:
 - Product ID and actual entry record; never synthesize a missing screening row.
 - Latest validated research-state file or complete portable Prompt 2 stage/source records (the dossier), final decision and vertical table. Reopen the saved record before handoff; stage labels alone are insufficient.
 - Horizontal update row.
-- Supplier shortlist and unanswered supplier questions.
+- Supplier shortlist and unanswered supplier questions; for an OEM route, the approved intended model/offer, specification differences/proposed improvements, price basis and immutable retail-reference link. Physical testing must validate that sourced model, not the reference brand.
 - Economic assumptions and break-even CAC/ROAS.
 - Qualitative public-market traction/facts/scope and evidence confidence; four-dimension commercial points out of 80; UAE validation dependencies, separate creative assessment, core coverage and overall confidence.
 - Rejection-gate status.
