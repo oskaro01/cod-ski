@@ -1,7 +1,7 @@
 # Prompt 2: Individual Product Deep Research and Sheet Update
 
-**Version:** 1.10
-**Revises:** v1.9; restores descriptive embedded hyperlinks instead of exposed URL strings in both exports, while preserving identical content, link destinations, Notes and export validation. OEM/reference separation, qualitative traction, the four commercial weights totalling 80, detailed deliverables, staged execution and sample-risk safeguards remain unchanged.
+**Version:** 1.11
+**Revises:** v1.10; prioritizes a bounded Reddit/forum customer-insight check at P2-2 and reuses it at P2-3 without a new search allowance or mandatory source gate. Embedded links, B/C parity, OEM/reference separation, qualitative traction, the four commercial weights totalling 80, detailed deliverables, staged execution and sample-risk safeguards remain unchanged.
 
 ## Purpose
 
@@ -22,7 +22,7 @@ Run only ONE stage per response. Start at P2-1, publish its actual findings and 
 | Stage | Work and required output | Supporting module |
 |---|---|---|
 | P2-1 Identity and intake | Actual entry record, original/current URL, model/variant, dated identity check, original-claim audit, target country/channel and missing business inputs | Main prompt identity rules |
-| P2-2 Market and customer reviews | Competitor comparison, country-tagged GCC buying evidence, positive and negative review themes, quality concerns and positioning gap | Main competitor and marketplace tasks |
+| P2-2 Market and customer reviews | Competitor comparison, country-tagged GCC buying evidence, positive and negative review themes, relevant Reddit/forum customer insights, quality concerns and positioning gap | Main competitor and marketplace tasks |
 | P2-3 Demand and UGC | Four evidence layers, source records, qualitative traction/facts, evidence confidence, GCC scope, UAE validation and separate creative support and compact creative proposals | `optional-tools/[UGC]-Search-and-Demand-Validation.md` |
 | P2-4 Supplier comparison | Direct leads, specification comparison, exact-variant price/MOQ/tiers, shipping/lead-time basis, supplier claims and quote/document gaps | Main supplier tasks |
 | P2-5 Economics and risks | Conservative/base/optimistic order economics, input sources/ranges, break-even measures, price/CAC/shipping/return sensitivities, risk gates and proposed sample test criteria | Main economics and compliance tasks |
@@ -208,6 +208,14 @@ For written reviews, record actual inspected counts, selection method, dates, va
 
 First pass per accessible relevant listing: inspect up to five recent and five low-rated written reviews, deduplicating overlaps. Inspect fewer when fewer are readable; record actual counts, source references, buyer-geography/purchase-status basis and purchase/use context. These are limits, not review quotas. A headline rating is not written-review inspection. Zero inspected reviews needs an access/availability explanation and a recovery action when decision-changing; inspect more only for a named material conflict. Sampled complaint shares are not population defect/return rates.
 
+### Customer insight: Reddit and relevant forums
+
+At P2-2, prioritize Reddit and product-relevant consumer forums when customer problems, workarounds, objections or differentiation remain unclear; do not wait for marketplace purchasing evidence to fail. Reuse relevant Quick Inquiry, Organic-First and earlier review/discussion records first. If a material customer question remains, use at most one focused Reddit/forum source-finding query, counted within the existing four-query demand allowance across P2-2/P2-3, not an extra pass. Stop when the question is adequately answered; no platform, subreddit or source-count quota applies.
+
+Inspect original posts/comments and record permalink, author/date, product/problem match, actual claim, purchase/use status, geographic basis and commercial-involvement limits in the existing source register. Reddit is not automatically authentic; paid/affiliate or brand content is not independent organic evidence. Recommendations, upvotes and purchase intentions are not purchases. International experiences can inform customer needs, not confirmed GCC buying; subreddit membership or language alone does not establish buyer geography. A single account does not establish a recurring complaint or a population defect rate.
+
+Use findings in the existing customer/problem, differentiation, risk and proposed-improvement records, not another report. Keep untested benefits PROPOSED. Missing or inaccessible Reddit content is a disclosed limitation, not an automatic traction downgrade or SAMPLE veto. P2-3 reuses these findings without repeating the lookup unless a named decision-changing gap remains within the existing limits.
+
 ### 3. Supplier deep research
 
 Find at least three supplier leads when practical. For each supplier,
@@ -260,7 +268,7 @@ sales indicators. Record what each source proves:
 - Multiple sellers or countries improve distribution context but do not
   automatically establish multiple independent demand signals.
 
-Collection order within the demand-search budget: inspect explicit marketplace bought/sold wording and its model/country/period/rounding, then the bounded written-review sample. A documented sales-based marketplace rank can corroborate relative activity; generic rank labels and search position do not establish purchases. If material independent corroboration is missing, search accessible original buyer discussions for an author/date, model, country basis and actual purchase/use statement; recommendations and intentions are not purchases. Do not add a mandatory discussion quota or repeat adequate P2-2 checks at P2-3.
+Buying-evidence collection order within the shared demand-search budget: inspect explicit marketplace bought/sold wording and its model/country/period/rounding, then the bounded written-review sample. A documented sales-based marketplace rank can corroborate relative activity; generic rank labels and search position do not establish purchases. Reuse inspected Reddit/forum records from P2-2; search further original buyer discussions only for a material purchasing-corroboration gap, recording author/date, model, country basis and actual purchase/use statement. Recommendations and intentions are not purchases. This buying-evidence sequence does not defer the earlier customer-insight check; do not add a discussion quota or repeat adequate P2-2 checks at P2-3.
 
 If only private evidence can close a decision-changing gap, record a redacted merchant-record request, owner and timing as EXTERNAL INPUT NEEDED; do not contact anyone automatically. Specify SKU, country, period, units versus orders, returns/cancellations basis and wholesale shipments versus end-customer sales. Supplier assertions remain SUPPLIER-REPORTED, not independent consumer-demand proof. Private documentation is not mandatory when public evidence already supports the decision. Keep buying activity, satisfaction/quality and creative popularity separate.
 
