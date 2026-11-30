@@ -1,7 +1,7 @@
 # Prompt 2: Individual Product Deep Research and Sheet Update
 
-**Version:** 1.9
-**Revises:** v1.8; requires lossless content parity between vertical and horizontal exports, including direct URLs, identical Notes and read-back validation of downloadable sheets. OEM/reference separation, qualitative traction, the four commercial weights totalling 80, detailed deliverables, staged execution and sample-risk safeguards remain unchanged.
+**Version:** 1.10
+**Revises:** v1.9; restores descriptive embedded hyperlinks instead of exposed URL strings in both exports, while preserving identical content, link destinations, Notes and export validation. OEM/reference separation, qualitative traction, the four commercial weights totalling 80, detailed deliverables, staged execution and sample-risk safeguards remain unchanged.
 
 ## Purpose
 
@@ -600,6 +600,14 @@ At P2-8, reopen the latest validated state or supplied portable stage/source rec
 | Research Decision              | SAMPLE, RESEARCH MORE, HOLD, or DROP                                                |
 | Notes                          | Compact summary using the labels below                                              |
 
+### Link display for both exports
+
+Use short, descriptive clickable text instead of exposed URL strings in both tables: retailer and country, supplier and model, or creator/platform. In chat, use Markdown embedded links in the form `[descriptive label](full direct URL)` and render the tables normally, not inside code fences. Do not append the raw address after the label. Keep exact/comparable status, dates and limitations visible beside the relevant link.
+
+The complete direct URL remains the hyperlink destination and is retained in the source register/state. Do not shorten, guess or replace it with a homepage or source ID. A descriptive embedded link satisfies the direct-URL requirement; the address need not be visible. Use identical labels, destinations and ordering in Outputs B/C.
+
+For downloadable spreadsheets, use native hyperlinks or linked text where supported, retaining every destination. If the writer cannot preserve all links in a cell, disclose the limitation and request a link-capable export format; do not silently drop links, expose raw addresses as a fallback or claim full export parity.
+
 ### Product-cost reporting for both exports
 
 Use the same Product Cost cell text in Outputs B/C, without extra columns or new research:
@@ -644,10 +652,10 @@ The horizontal 11-column table must be a direct rearrangement of the vertical tw
 
 - Preserve 100% of the content in all 11 corresponding fields. Do not shorten, summarize, omit or rewrite any corresponding cell, including product identity and the approved OEM/reference distinction.
 - Map the complete Output B `Product ID / Name` value unchanged to Output C `Product Name`. The other ten corresponding fields use their identical column names. Keep the original eleven horizontal headers; do not add a Product ID or entry-route column.
-- Preserve all direct URLs, prices, specifications, evidence references, verification statuses, confidence labels and limitations. Source IDs may accompany direct URLs, never replace them. Do not use placeholders such as "See above."
+- Preserve all direct URL destinations as descriptive embedded links, plus prices, specifications, evidence references, verification statuses, confidence labels and limitations. Source IDs may accompany clickable links, never replace them. Do not use placeholders such as "See above."
 - Include the complete, identical standardized Notes in both tables. Generate it once; do not independently rewrite it for either orientation.
-- Apply this requirement to both chat-visible tables and downloadable spreadsheet exports. Render both orientations from the same saved field values, not separately generated summaries. Only markup escaping needed to display the unchanged content is allowed.
-- Before publishing, compare all 11 corresponding cell values against the shared record and fix every mismatch. For downloadable sheets, reopen the written file and read back both orientations; compare their actual cell text, including direct URLs and full Notes, not just displayed hyperlink labels or intended writes. Never claim parity or validated export status without the check. If validation cannot be completed, report EXPORT VALIDATION PENDING rather than presenting an unchecked file as complete.
+- Apply this requirement to both chat-visible tables and downloadable spreadsheet exports. Render both orientations from the same saved field values, not separately generated summaries. Markup escaping and native hyperlink formatting may differ by medium; the visible text, full Notes and underlying link destinations must not change.
+- Before publishing, compare all 11 corresponding fields against the shared record and fix every mismatch. Check the complete visible text and every embedded link label/destination in order, not exposed URL strings or Markdown syntax alone. For downloadable sheets, reopen the written file and read back both orientations, including hyperlink targets and full Notes; matching labels alone or intended writes are not validation. Never claim parity or validated export status without the check. If validation cannot be completed, report EXPORT VALIDATION PENDING rather than presenting an unchecked file as complete.
 
 The separate `Original Screening / Entry Route` field in Output B is the only unmapped field because Output C has no dedicated column for it. Keep it in Output B and preserve its underlying record in the dossier/state; do not discard it or add a twelfth horizontal column.
 
