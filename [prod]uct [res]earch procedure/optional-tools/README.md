@@ -1,6 +1,6 @@
 # Research modules and standalone tools
 
-These files are separate modules used by Individual Prompt 2 v1.12. The folder name is retained for existing paths. Demand assessment, a gap audit, the decision explanation and Notes are part of the staged workflow. Additional browsing happens only when a material question needs it. Each file can also run independently for a later update.
+These files are separate modules used by Individual Prompt 2 v1.13. The folder name is retained for existing paths. Demand assessment, a gap audit, the decision explanation and Notes are part of the staged workflow. Additional browsing happens only when a material question needs it. Each file can also run independently for a later update.
 
 | Need | File | Result |
 |---|---|---|
@@ -46,7 +46,9 @@ For standalone module use, provide the latest applicable state or actual product
 
 ## Current methodology
 
-Individual Prompt 2 execution is v1.12. Qualitative public-market traction replaces the numerical Demand Index: ENCOURAGING / MIXED / WEAK / UNASSESSABLE with facts and separate HIGH/MEDIUM/LOW evidence confidence. UAE is the default launch market; disclose actual country/model and current/historical scope. Regional storefront feedback may be MARKETPLACE-ASSOCIATED without proving buyer residency; explicitly global/imported pools are not GCC purchasing. One credible activity source can justify research; independent corroboration strengthens confidence rather than satisfying a fixed quota. Missing GCC UGC is not a traction/confidence penalty. Relevant inspected creative demonstrations remain part of U1, including international/editorial/brand evidence with limits disclosed.
+Individual Prompt 2 execution is v1.13. Qualitative public-market traction replaces the numerical Demand Index: ENCOURAGING / MIXED / WEAK / UNASSESSABLE with facts and separate HIGH/MEDIUM/LOW evidence confidence. UAE is the default launch market; disclose actual country/model and current/historical scope. Regional storefront feedback may be MARKETPLACE-ASSOCIATED without proving buyer residency; explicitly global/imported pools are not GCC purchasing. One credible activity source can justify research; independent corroboration strengthens confidence rather than satisfying a fixed quota. Missing GCC UGC is not a traction/confidence penalty. Relevant inspected creative demonstrations remain part of U1, including international/editorial/brand evidence with limits disclosed.
+
+P2-5 still produces numerical illustrative economics when actual costs are missing: reuse relevant current/historical product data, matched comparables and tariffs, then label remaining what-if inputs explicitly. Keep actual costs UNKNOWN where appropriate and save/reuse the assumption set. P2-6 must not replace those numerical illustrations with blanks or treat them as verified profitability; the existing commercial and SAMPLE gates still apply.
 
 Sample readiness retains 15 core items, 80% core minimum and all financial/safety/supplier entry gates. D1/D2 require a market case adequate for a bounded sample, with scope, confidence and UAE validation; an ENCOURAGING label alone does not approve SAMPLE. Resolve named UAE demand/fit dependencies before a UAE commercial pilot. Commercial weights remain creative 15, economics 30, competition 10 and supplier/execution 25, totalling 80 with no redistribution or normalization to /100. Keep the qualitative demand case separate. Preserve historical scores/denominators; formatting does not recalculate them. Detailed stages, Notes and both exports remain intact.
 
@@ -59,13 +61,16 @@ Use these synthetic cases to compare actual agent outputs before/after future ex
 | Test input or observed output | Expected behavior |
 |---|---|
 | Complete, well-supported input for the active stage | Deliver its required outputs and check references; COMPLETE does not independently approve SAMPLE. |
-| Supplier quote unavailable after the bounded check | Keep actual cost UNKNOWN; retain three same-offer scenarios with honest limits and a conditional threshold or justified NOT CALCULABLE; COMPLETE WITH DEPENDENCIES can advance where supported. |
+| Supplier quote unavailable after the bounded check | Keep actual cost UNKNOWN but calculate three numerical same-offer illustrations using applicable benchmarks and labelled what-if inputs, plus a conditional threshold. Missing actuals alone do not justify blank scenarios; COMPLETE WITH DEPENDENCIES can advance where supported. |
 | Conservative/base/optimistic columns use different products or pack sizes | INCOMPLETE; repair the scenario basis, retaining those offers only as labelled competitor benchmarks or separate comparisons. |
-| Sensitivities omit CAC/shipping/returns, or show formulas only | INCOMPLETE unless each unavailable numerical result has an allowed NOT CALCULABLE explanation, missing input and action. No invented defaults. |
+| Sensitivities omit CAC/shipping/returns, or show formulas only | Calculate them from the saved numerical assumption set, including explicit illustrative changes. INCOMPLETE unless an essential conditional input remains genuinely unspecified with a justified NOT CALCULABLE explanation/action. No fabricated observed values or industry defaults. |
 | A combined procurement-plus-CAC budget is called a supplier ceiling | Fix one cost/CAC and the target before reporting a conditional maximum, or disclose why it cannot be calculated. |
 | Workbook counts/selected rows pass, but old values or history were not compared | Do not claim full validation; retain the last good state and the actual update/limits. An unavailable expected prior version leaves that comparison UNCHECKED, not fabricated or a restart. |
 | GCC review bodies are blocked; video metadata is readable | Document attempts/limits without a quota or automatic demand rejection; metadata remains NOT INSPECTED for demonstration claims. |
 | An economic input uses a sourced, bounded estimate with sensitivity and verification action | Assess it under the existing rubric, not automatically MISSING merely because it is not an actual quote. |
+| Exact-product historical data or comparable offers are captured | Use applicable dated benchmarks with differences disclosed, not as current exact quotes; a comparable OEM price never becomes a branded wholesale fact. |
+| No captured benchmark exists for a residual CAC/return input | Use a labelled illustrative stress/target assumption with rationale/action where meaningful; keep actuals UNKNOWN and do not treat the illustration alone as decision-grade economics. |
+| A later stage needs the model but no new financial evidence exists | Reuse the saved assumption set; do not reroll values, erase the numerical model or promote old AI assumptions into observed history. |
 | A repair changes an earlier cost after later research was saved | Preserve later findings; mark dependent results STALE and repair them before decision. Never discard the latest state to restart from an older file. |
 | A gate says PASS without required evidence, or B/C labels match but link targets differ | Reject the unsupported gate/parity claim; repair required work before stage completion or approval. |
 | File tools unavailable, but complete portable stage/source records exist | Use TEXT EXPORT ONLY and disclose actual check limits; no fake download, saved-file or read-back claim. |
