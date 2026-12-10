@@ -77,6 +77,8 @@ If file creation is unavailable, the agent must say `TEXT EXPORT ONLY` and retur
 
 Prompt 2's supporting modules return changes to the main controller, which is the sole file writer. The saved records preserve the detailed dossier, three economic scenarios, Notes and exports; compact checkpoint messages do not replace those findings. A storage check preserves recorded evidence and limitations, not a guarantee that every source claim is true.
 
+Prompt 2 v1.12 also checks the active stage's required inputs/outputs before advancing. Its existing checkpoint reports COMPLETE, COMPLETE WITH DEPENDENCIES or INCOMPLETE with output/record references and actual validation limits. CONTINUE resumes procedural omissions first; a documented quote/access dependency can carry forward when it does not prevent the next stage's work. No separate repair prompt, extra module or automatic sample approval is introduced. Use the same main prompt plus four modules; detailed tables, Notes, commercial weights and research/response limits are unchanged.
+
 ## Input Capacity
 
 | Stage or Prompt | Input per Run | Main Purpose |
