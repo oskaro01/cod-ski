@@ -77,6 +77,8 @@ If file creation is unavailable, the agent must say `TEXT EXPORT ONLY` and retur
 
 Prompt 2's supporting modules return changes to the main controller, which is the sole file writer. The saved records preserve the detailed dossier, three economic scenarios, Notes and exports; compact checkpoint messages do not replace those findings. A storage check preserves recorded evidence and limitations, not a guarantee that every source claim is true.
 
+Only Prompt 2's final presentation changes: P2-8 now delivers one validated, link-enabled HTML file with complete vertical B and horizontal C tables and identical Notes. Chat normally contains its link, decision, limits and the usual research-state checkpoint, not compulsory copies of both tables. Checkpoint files remain workbook-first with the existing JSON/text fallbacks and preservation checks unchanged; HTML does not replace them. An additional formatted spreadsheet or external working-sheet write is provided only on request. If no file tools exist, retain complete portable text exports under the existing fallback rules.
+
 ## Input Capacity
 
 | Stage or Prompt | Input per Run | Main Purpose |

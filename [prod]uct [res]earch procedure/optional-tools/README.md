@@ -7,7 +7,7 @@ These files are separate modules used by Individual Prompt 2 v1.6. The folder na
 | P2-3: marketplace, buyer, category/problem and creator evidence | `[UGC]-Search-and-Demand-Validation.md` | Demand assessment and focused evidence supplement; legacy filename retained |
 | P2-6: audit and close decision-changing gaps | `[Evidence-Gap]-Closure.md` | Changes, unresolved dependencies and provisional readiness |
 | P2-7: explain the fully assessed decision | `Product-[Decision]-Summary.md` | Decision, promising evidence, risks and next actions |
-| P2-8: format final findings | `Standardized-[Notes].md` | Copy-ready Notes reused in both requested exports |
+| P2-8: format final findings | `Standardized-[Notes].md` | Notes reused in complete B/C tables inside one link-enabled HTML export |
 
 Typical use:
 
@@ -23,6 +23,8 @@ Each stage publishes findings and waits for CONTINUE. The main controller sets t
 ## How to run
 
 For the staged workflow, supply the main Individual Prompt 2 and these four files in a browsing-enabled chat. An agent with workspace access can read the modules at their assigned stage. ChatGPT cannot open a local path just because the prompt names it: attach the files at the start, or supply a requested module when needed. The controller discloses missing modules and follows its own available standards without pretending the missing file was read.
+
+Prompt 2's HTML delivery revision changes only final presentation: P2-8 supplies one validated HTML file containing both complete tables and identical Notes, with a short chat checkpoint instead of compulsory duplicate tables. Research-state checkpoints remain workbook-first with the existing JSON/text fallbacks, backups, preservation and read-back checks. HTML is not a replacement memory file. Extra formatted spreadsheets or external working-sheet writes require an explicit request; the normal research-state workbook still saves as before.
 
 For standalone use, paste only the tool needed for the current question. Identify Product ID, exact variant and target country; reuse actual available records. In another conversation, supply the relevant stage findings, sources and latest supported decision. IDs alone cannot recover missing research.
 

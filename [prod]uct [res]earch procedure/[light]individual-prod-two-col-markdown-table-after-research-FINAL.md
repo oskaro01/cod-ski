@@ -1,7 +1,7 @@
 # Prompt 2: Individual Product Deep Research and Sheet Update
 
-**Version:** 1.11
-**Revises:** v1.10; prioritizes a bounded Reddit/forum customer-insight check at P2-2 and reuses it at P2-3 without a new search allowance or mandatory source gate. Embedded links, B/C parity, OEM/reference separation, qualitative traction, the four commercial weights totalling 80, detailed deliverables, staged execution and sample-risk safeguards remain unchanged.
+**Version:** 1.11.1
+**Revises:** v1.11; changes final P2-8 delivery to one link-enabled HTML export with both complete B/C tables and a short chat checkpoint. Existing workbook-first research-state saving, backups/read-back checks, JSON/text fallbacks, research and financial methods, Notes, B/C parity, scoring and approval gates remain unchanged. This is an export-only revision, not the previously withdrawn v1.12/v1.13 changes.
 
 ## Purpose
 
@@ -28,7 +28,7 @@ Run only ONE stage per response. Start at P2-1, publish its actual findings and 
 | P2-5 Economics and risks | Conservative/base/optimistic order economics, input sources/ranges, break-even measures, price/CAC/shipping/return sensitivities, risk gates and proposed sample test criteria | Main economics and compliance tasks |
 | P2-6 Evidence-gap closure | Audit all 15 core items; research up to three decision-changing gaps, update affected inputs and list unresolved dependencies | `optional-tools/[Evidence-Gap]-Closure.md` |
 | P2-7 Final decision | Current 15-item coverage ledger, qualitative traction/limits, four commercial ratings/points out of 80, confidence, gate references, canonical decision and short explanation | Main decision rules, then `optional-tools/Product-[Decision]-Summary.md` |
-| P2-8 Notes and exports | Final Notes, vertical two-column table, horizontal 11-column row and Stage 3 handoff/readiness | `optional-tools/Standardized-[Notes].md` and Outputs B/C |
+| P2-8 Notes and exports | Final Notes, complete vertical B and horizontal 11-column C in one validated HTML export, plus Stage 3 handoff/readiness and the normal research-state checkpoint | `optional-tools/Standardized-[Notes].md` and Outputs B/C |
 
 The tasks below define research standards; they are not instructions to execute every task in the first response. Output A is the cumulative published record from P2-1 through P2-7. Produce Outputs B/C only at P2-8. Before P2-7, label assessments PROVISIONAL / FINAL DECISION PENDING and never grant SAMPLE. A documented disqualifying finding may end research early with a sourced DROP and checkpoint; do not perform unnecessary remaining research. Ask whether to prepare exports. Final scoring cannot be inferred from unfinished stages.
 
@@ -44,7 +44,7 @@ Pass only the active Product ID, exact variant/country, actual source records lo
 
 ### Compact output and checkpoint contract
 
-Use short factual records and source IDs; no product cards, images, decorative output or repeated dossiers. Use a compact comparison table only where it helps. P2-1 maximum 500 words; P2-2/3/4/6 maximum 900 each; P2-5 maximum 1,100; P2-7 maximum 900 including the core ledger and summary; P2-8 maximum 1,200 including both exports. Exclude URL strings; do not pad to these limits. These are stage limits, not a requirement to recreate a full report at every pause.
+Use short factual records and source IDs; no product cards, images, decorative output or repeated dossiers. Use a compact comparison table only where it helps. P2-1 maximum 500 words; P2-2/3/4/6 maximum 900 each; P2-5 maximum 1,100; P2-7 maximum 900 including the core ledger and summary; P2-8 chat maximum 1,200. Exclude URL strings; do not pad to these limits. The complete HTML export is not truncated to the chat budget. These are stage limits, not a requirement to recreate a full report at every pause.
 
 Keep one source register with stable IDs: direct URL or supplied-document reference, country/platform, date checked, publication/measurement period when available, exact/comparable/category/problem match, captured claim/value and verification limitation. Publish new records once; later stages cite their IDs. Reopen only for volatile/stale facts, conflicts or named gaps. Distinguish marketplace-associated feedback from confirmed buyer geography and global/imported pools; never infer residency solely from the storefront or count a syndicated review pool twice.
 
@@ -589,9 +589,17 @@ INFERENCE, UNKNOWN, NOT CAPTURED or PENDING. Distinguish an accessible
 supplier claim from independently supported performance. Store each source
 once in the dossier, reuse its ID, and retain important direct links in exports.
 
+### Final export delivery: HTML
+
+At P2-8, create one downloadable, self-contained UTF-8 file named `[Product-ID]-P2-Exports-vNNN.html`, containing the full Output B vertical table and Output C horizontal table. Generate both from the same saved field values, with identical Notes and descriptive clickable links. Include Product ID/variant, research date, recorded decision and source research-state filename/revision for traceability. Use a small static template with inline styling, readable wrapped text and horizontal scrolling for the wide table; no external libraries, remote assets or new research. Escape source text and link attributes, preserve the full direct URL destinations and do not execute source-provided markup.
+
+This changes final presentation only. Keep the existing workbook-first research-state checkpoint, backups, cumulative products/rows, source records, history and validation process exactly as specified above. HTML is not the research-state file or its replacement. Do not convert checkpoints to JSON, replace a supplied working sheet with an HTML page or discard earlier rows. No separate formatted XLSX export or Link Register is required by default; an external working-sheet update or additional export requires an explicit request.
+
+Reopen and parse the written HTML with file tools before publishing; verify the 12 vertical fields, 11 horizontal columns and the parity checks below against the saved shared record. In normal chat return the actual HTML download link, recorded decision, material limitations, actual validation result and usual research-state checkpoint/link. Do not reprint both full tables unless requested. Validated B/C delivery inside HTML satisfies their publication requirement; do not leave P2-8 incomplete solely because a chat copy was not printed. If file creation/read-back fails, retain the checked research state and mark the HTML export PENDING; never claim a successful write or validation. If file creation is unavailable, use the existing TEXT EXPORT ONLY recovery path and provide the complete B/C tables as portable chat output, split into labelled parts when needed. No uploaded HTML file or download link may be invented.
+
 ## Output B: vertical two-column export
 
-At P2-8, reopen the latest validated state or supplied portable stage/source records and confirm the supported P2-7 decision before producing exactly one vertical table for the individual product. Build the export field values once, retain them in the existing state/portable export and reuse them unchanged in Output C under the parity contract below. Preserve all detailed findings and calculation inputs in state; the tables do not replace them:
+At P2-8, reopen the latest validated state or supplied portable stage/source records and confirm the supported P2-7 decision before producing exactly one vertical table for the individual product in the HTML export. Build the export field values once, retain them in the existing state/portable export and reuse them unchanged in Output C under the parity contract below. Preserve all detailed findings and calculation inputs in state; the tables do not replace them:
 
 | Column                         | Information to enter                                                                |
 |--------------------------------|-------------------------------------------------------------------------------------|
@@ -610,11 +618,11 @@ At P2-8, reopen the latest validated state or supplied portable stage/source rec
 
 ### Link display for both exports
 
-Use short, descriptive clickable text instead of exposed URL strings in both tables: retailer and country, supplier and model, or creator/platform. In chat, use Markdown embedded links in the form `[descriptive label](full direct URL)` and render the tables normally, not inside code fences. Do not append the raw address after the label. Keep exact/comparable status, dates and limitations visible beside the relevant link.
+Use short, descriptive clickable text instead of exposed URL strings in both tables: retailer and country, supplier and model, or creator/platform. In HTML, use individual anchor links so a cell can retain multiple different inline destinations. For requested or fallback chat tables, use Markdown embedded links in the form `[descriptive label](full direct URL)` and render the tables normally, not inside code fences. Do not append the raw address after the label. Keep exact/comparable status, dates and limitations visible beside the relevant link.
 
 The complete direct URL remains the hyperlink destination and is retained in the source register/state. Do not shorten, guess or replace it with a homepage or source ID. A descriptive embedded link satisfies the direct-URL requirement; the address need not be visible. Use identical labels, destinations and ordering in Outputs B/C.
 
-For downloadable spreadsheets, use native hyperlinks or linked text where supported, retaining every destination. If the writer cannot preserve all links in a cell, disclose the limitation and request a link-capable export format; do not silently drop links, expose raw addresses as a fallback or claim full export parity.
+Only if an additional downloadable spreadsheet is explicitly requested, use native hyperlinks or linked text where supported, retaining every destination. If the writer cannot preserve all links in a cell, disclose that export's limitation; the full link-enabled HTML remains available. Do not silently drop links, expose raw addresses as a fallback or claim full spreadsheet parity. This optional presentation export does not alter the normal research-state workbook requirement.
 
 ### Product-cost reporting for both exports
 
@@ -644,9 +652,9 @@ Use the Standardized Notes module at P2-8 and for later formatting updates, with
 
 ## Output C: horizontal update row for the original sheet
 
-At P2-8, also provide one horizontal Markdown row using the original 11-column
-sheet format. This is the main working-sheet view, not an abbreviated export.
-The template defines the columns only; populate it with the actual shared field values:
+At P2-8, include one horizontal HTML table with the original 11 columns and one
+complete product row. This preserves the main working-sheet layout, not an abbreviated export.
+The Markdown template below defines the columns only, not a requirement to repeat them in normal chat. Populate the HTML with the actual shared field values; provide a Markdown copy only on request or for the TEXT EXPORT ONLY fallback:
 
 ``` text
 | Product Name | Category | Competitor/Product Link | Supplier Link | Product Cost (USD) | Competitor Selling Price (USD) | UGC Video/Post Link | UGC Views / Engagement | Trend / Demand | Research Decision | Notes |
@@ -662,12 +670,12 @@ The horizontal 11-column table must be a direct rearrangement of the vertical tw
 - Map the complete Output B `Product ID / Name` value unchanged to Output C `Product Name`. The other ten corresponding fields use their identical column names. Keep the original eleven horizontal headers; do not add a Product ID or entry-route column.
 - Preserve all direct URL destinations as descriptive embedded links, plus prices, specifications, evidence references, verification statuses, confidence labels and limitations. Source IDs may accompany clickable links, never replace them. Do not use placeholders such as "See above."
 - Include the complete, identical standardized Notes in both tables. Generate it once; do not independently rewrite it for either orientation.
-- Apply this requirement to both chat-visible tables and downloadable spreadsheet exports. Render both orientations from the same saved field values, not separately generated summaries. Markup escaping and native hyperlink formatting may differ by medium; the visible text, full Notes and underlying link destinations must not change.
-- Before publishing, compare all 11 corresponding fields against the shared record and fix every mismatch. Check the complete visible text and every embedded link label/destination in order, not exposed URL strings or Markdown syntax alone. For downloadable sheets, reopen the written file and read back both orientations, including hyperlink targets and full Notes; matching labels alone or intended writes are not validation. Never claim parity or validated export status without the check. If validation cannot be completed, report EXPORT VALIDATION PENDING rather than presenting an unchecked file as complete.
+- Apply this requirement to the final HTML and any requested/fallback chat tables or additional spreadsheet exports. Render both orientations from the same saved field values, not separately generated summaries. Markup escaping and native hyperlink formatting may differ by medium; the visible text, full Notes and underlying link destinations must not change.
+- Before publishing, compare all 11 corresponding fields against the shared record and fix every mismatch. Reopen the written HTML and parse both table orientations, comparing complete visible text, full Notes and every embedded link label/destination in order; decode HTML entities and account for structural line breaks without abbreviating content. Matching labels alone, URL counts or intended writes are not validation. Apply actual read-back checks to additional requested downloadable exports too. Never claim parity or validated export status without the check. If validation cannot be completed, report EXPORT VALIDATION PENDING rather than presenting an unchecked file as complete.
 
 The separate `Original Screening / Entry Route` field in Output B is the only unmapped field because Output C has no dedicated column for it. Keep it in Output B and preserve its underlying record in the dossier/state; do not discard it or add a twelfth horizontal column.
 
-Keep the existing P2-8 response budget. If both lossless tables cannot fit, retain the shared values and publish labelled parts over paused responses, stating exactly which export/fields remain. Never shorten either table, including Output B, merely to meet the budget or manufacture parity. Do not mark P2-8 COMPLETE until both full exports and the required parity checks are finished.
+Keep the P2-8 chat response budget and publish both full tables in the HTML rather than duplicating them in chat. If chat tables are explicitly requested or required by the no-file fallback and cannot fit, retain the shared values and publish labelled parts over paused responses, stating exactly which export/fields remain. Never shorten either table, including Output B, merely to meet the budget or manufacture parity. P2-8 is COMPLETE only when both full tables have been delivered in the validated HTML or complete fallback, the required parity checks are finished and the usual state checkpoint/handoff is accounted for; a separately requested chat copy is not a prerequisite for HTML delivery.
 
 ## Handoff to Prompt 3
 
@@ -678,8 +686,8 @@ Only a product with the Prompt 2 decision **SAMPLE** can enter:
 Pass forward:
 
 - Product ID and actual entry record; never synthesize a missing screening row.
-- Latest validated research-state file or complete portable Prompt 2 stage/source records (the dossier), final decision and vertical table. Reopen the saved record before handoff; stage labels alone are insufficient.
-- Horizontal update row.
+- Latest validated research-state file or complete portable Prompt 2 stage/source records (the dossier), final decision and complete vertical table in the HTML export or text fallback. Reopen the saved record before handoff; stage labels alone are insufficient.
+- Complete horizontal update row in the same HTML export or text fallback.
 - Supplier shortlist and unanswered supplier questions; for an OEM route, the approved intended model/offer, specification differences/proposed improvements, price basis and immutable retail-reference link. Physical testing must validate that sourced model, not the reference brand.
 - Economic assumptions and break-even CAC/ROAS.
 - Qualitative public-market traction/facts/scope and evidence confidence; four-dimension commercial points out of 80; UAE validation dependencies, separate creative assessment, core coverage and overall confidence.
