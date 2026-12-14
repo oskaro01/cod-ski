@@ -51,6 +51,12 @@ Each group completes both stages before the next group starts. Groups can contai
 
 The original stage files remain the methodology and can still be run separately using the same internal pauses. Their research criteria, scores and final table formats are preserved. Optional 2A still checks one competitor alternative after it is noticed during individual Prompt 2 research.
 
+## Optional Comparison After Prompt 2 Economics
+
+After P2-5, attach or paste the [Sourcing Route and Channel Viability Check](<./[prod]uct [res]earch procedure/optional-tools/Sourcing-Route-and-Channel-Viability-Check.md>) and ask: `Run this optional comparison using our actual P2-4/P2-5 records. Keep the selected offer and channel unchanged; retain P2-6 as the next stage.` Supply the latest state or actual records if they are unavailable. It handles one product, up to four relevant route/channel combinations and at most 500 output words, without another full supplier search or three new scenarios per route. If you do not request it, ordinary CONTINUE proceeds directly to P2-6.
+
+Wholesale versus retail describes purchasing; both can support branded resale. Noon versus your website describes selling. OEM/private label changes the intended offer and requires your approval and revalidation. The check may identify a conditional affordable buying price while an actual quote remains UNKNOWN; that ceiling is not a supplier offer or permission to order. Resolve named gaps through P2-6, then make the final decision at P2-7 under the existing gates.
+
 ## Keeping Research Between Steps
 
 The 15-product staged prompt, both connected workflows, standalone 0.2/0.3/1B and individual Prompt 2 include the same saved-state rules. These rules are inside the prompts; there is no additional methodology file to attach.
@@ -91,6 +97,7 @@ Only Prompt 2's final presentation changes: P2-8 now delivers one validated, lin
 | Prompt 1B - Full Screening | Up to 5 prepared products; research up to 2 per response | Market evidence, feasibility evidence, then the group's final 11-column table |
 | Light Supplier-Inquiry Screen | Normally 15 supplied products; up to 3 per response | Ten light dependency checks; prepare supplier inquiries without purchase/sample approval |
 | Prompt 2 - Individual Commercial Validation | 1 product | Perform detailed commercial, supplier, demand, UGC, and unit-economics validation |
+| Optional Route and Channel Viability Check | 1 product after P2-5; up to 4 relevant combinations | Reuse supplier/economics findings; compare route feasibility and conditional buying ceilings before P2-6 |
 | Optional Prompt 2A - Competitor Alternative | 1 alternative product | Compare a potentially stronger competitor or product variation |
 | UGC and Demand Validation Tool | 1 product | Assess marketplace traction, creator content and named evidence gaps |
 | Evidence Gap Closure Tool | 1 product | Research specific missing or unverified evidence |

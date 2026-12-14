@@ -1,7 +1,7 @@
 # Prompt 2: Individual Product Deep Research and Sheet Update
 
-**Version:** 1.11.1
-**Revises:** v1.11; changes final P2-8 delivery to one link-enabled HTML export with both complete B/C tables and a short chat checkpoint. Existing workbook-first research-state saving, backups/read-back checks, JSON/text fallbacks, research and financial methods, Notes, B/C parity, scoring and approval gates remain unchanged. This is an export-only revision, not the previously withdrawn v1.12/v1.13 changes.
+**Version:** 1.11.2
+**Revises:** v1.11.1; adds a bounded branded-supplier coverage check at P2-4 and an optional light sourcing-route/channel comparison after P2-5. Detailed economics, workbook-first research-state saving and fallbacks, HTML delivery, Notes, B/C parity, scoring and approval gates remain unchanged. This does not restore the previously withdrawn v1.12/v1.13 changes.
 
 ## Purpose
 
@@ -24,7 +24,7 @@ Run only ONE stage per response. Start at P2-1, publish its actual findings and 
 | P2-1 Identity and intake | Actual entry record, original/current URL, model/variant, dated identity check, original-claim audit, target country/channel and missing business inputs | Main prompt identity rules |
 | P2-2 Market and customer reviews | Competitor comparison, country-tagged GCC buying evidence, positive and negative review themes, relevant Reddit/forum customer insights, quality concerns and positioning gap | Main competitor and marketplace tasks |
 | P2-3 Demand and UGC | Four evidence layers, source records, qualitative traction/facts, evidence confidence, GCC scope, UAE validation and separate creative support and compact creative proposals | `optional-tools/[UGC]-Search-and-Demand-Validation.md` |
-| P2-4 Supplier comparison | Direct leads, specification comparison, exact-variant price/MOQ/tiers, shipping/lead-time basis, supplier claims and quote/document gaps | Main supplier tasks |
+| P2-4 Supplier comparison | Direct leads, bounded branded-route coverage where applicable, specification comparison, exact-variant price/MOQ/tiers, shipping/lead-time basis, supplier claims and quote/document gaps | Main supplier tasks |
 | P2-5 Economics and risks | Conservative/base/optimistic order economics, input sources/ranges, break-even measures, price/CAC/shipping/return sensitivities, risk gates and proposed sample test criteria | Main economics and compliance tasks |
 | P2-6 Evidence-gap closure | Audit all 15 core items; research up to three decision-changing gaps, update affected inputs and list unresolved dependencies | `optional-tools/[Evidence-Gap]-Closure.md` |
 | P2-7 Final decision | Current 15-item coverage ledger, qualitative traction/limits, four commercial ratings/points out of 80, confidence, gate references, canonical decision and short explanation | Main decision rules, then `optional-tools/Product-[Decision]-Summary.md` |
@@ -41,6 +41,8 @@ The supporting files remain separate. Their relevant functions are required at t
 For a local agent, read the named module when its stage is reached. In a chat without workspace access, attach this prompt and the four module files at the start, or supply each module when requested. A local filename is not accessible merely because it appears in this prompt. If a module is absent, report MODULE NOT PROVIDED, execute the corresponding standards already specified here, and mark that its additional instructions were not applied; never pretend to have read it. Missing instructions needed for a defensible decision remain a dependency. No automatic merge or invented module contents.
 
 Pass only the active Product ID, exact variant/country, actual source records loaded from state, latest relevant findings and the named question to a module. In staged use, this controller determines timing, output and state-file writes: modules return findings/changes without creating competing file versions. They cannot independently approve SAMPLE, restart research, generate all exports or advance the next stage. Standalone module behavior remains available when the user requests it separately.
+
+Optional after P2-5: when the user requests a route comparison, use `optional-tools/Sourcing-Route-and-Channel-Viability-Check.md` with the actual P2-4/P2-5 records. It compares up to four relevant offer/sourcing-route/sales-channel combinations without replacing the three economic scenarios, selecting a new offer or granting a final decision. It is not a fifth required module or an automatic extra stage; supply its contents separately in chats without workspace access. This controller saves the returned comparison under P2-5, preserves the selected model and earlier inputs, and retains P2-6 as the scheduled next stage. If unfinished, resume the comparison first; if complete, ask to proceed to P2-6 and wait. CONTINUE alone after ordinary P2-5 still advances directly to P2-6. Carry named gaps into that existing stage without resetting its research allowance.
 
 ### Compact output and checkpoint contract
 
@@ -234,6 +236,10 @@ record:
 - Warranty, defect, replacement, and after-sales terms.
 
 Choose routes appropriate to the business model. For branded resale, prioritize the brand's distributor/dealer programme and supported authorized supply; a similar-looking OEM offer is not the branded model. For private label, compare manufacturers against required specifications without borrowing the branded reference's sales/performance claims. Record seller role, authorization evidence, exact variant/quantity tier and quote dependencies. A programme verifies an inquiry route, not an exact-SKU price, factory identity or a shipping commitment. Do not substitute retail-to-retail price differences for wholesale economics. Missing quotations may be acceptable at screening, but the SAMPLE requirements below still need supported price and cost inputs or defensible bounded estimates.
+
+For branded products at P2-4, check route coverage within the existing comparison: first official brand/category distributor or dealer routes, then target-country wholesalers/importers/trade suppliers and relevant retailer corporate/B2B routes. Search the exact model and regional suffix within these routes; do not fill the comparison with unrelated OEMs or retail offers and call branded sourcing complete. Reuse captured sources; allow at most three focused source-finding queries total for this coverage check, not per route or country. Stop earlier when a credible exact-product inquiry route is captured and no named decision-changing coverage gap remains. Other-GCC/international expansion is conditional on an unresolved material gap, not a compulsory six-country sweep.
+
+Record coverage as CHECKED with source references and outcome, NOT VERIFIED after an unsuccessful check, or NOT ASSESSED with a reason; these are search-coverage labels, not supplier approvals. Distinguish supplier-claimed from independently supported authorization, including country/category scope. A brand logo, directory entry, corporate contact or B2B account does not confirm exact-SKU stock, reseller eligibility, a wholesale discount or acceptable MOQ. Preserve unresolved quote/terms dependencies and route-specific refusals. Later leads update P2-4 with dated corrections and affected economics marked STALE; do not erase earlier findings. Retail purchase and wholesale purchase can serve the same branded-resale model; they are not sequential business models. A failed supplier/route does not by itself reject every sourcing opportunity or require indefinite searching before HOLD or DROP.
 
 Compare competitor specifications against supplier specifications field
 by field. Mark each field **match**, **difference**, or **unknown**.

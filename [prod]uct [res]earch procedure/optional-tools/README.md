@@ -1,6 +1,6 @@
 # Research modules and standalone tools
 
-These files are separate modules used by Individual Prompt 2 v1.6. The folder name is retained for existing paths. Demand assessment, a gap audit, the decision explanation and Notes are part of the staged workflow. Additional browsing happens only when a material question needs it. Each file can also run independently for a later update.
+These files are separate modules and tools used by Individual Prompt 2 v1.11.2. The folder name is retained for existing paths. Demand assessment, a gap audit, the decision explanation and Notes are part of the staged workflow. Additional browsing happens only when a material question needs it. Each file can also run independently for a later update.
 
 | Need | File | Result |
 |---|---|---|
@@ -8,6 +8,7 @@ These files are separate modules used by Individual Prompt 2 v1.6. The folder na
 | P2-6: audit and close decision-changing gaps | `[Evidence-Gap]-Closure.md` | Changes, unresolved dependencies and provisional readiness |
 | P2-7: explain the fully assessed decision | `Product-[Decision]-Summary.md` | Decision, promising evidence, risks and next actions |
 | P2-8: format final findings | `Standardized-[Notes].md` | Notes reused in complete B/C tables inside one link-enabled HTML export |
+| Optional after P2-5: compare sourcing routes and sales channels | `Sourcing-Route-and-Channel-Viability-Check.md` | Up to four combinations; contribution or a conditional buying ceiling, blockers and next actions |
 
 Typical use:
 
@@ -20,9 +21,11 @@ P2-1 Identity > P2-2 Market/reviews > P2-3 Demand/UGC
 
 Each stage publishes findings and waits for CONTINUE. The main controller sets timing, output limits and approval gates. Reuse findings already captured; the modules do not launch repeated research automatically. P2-6 always audits gaps but can finish without browsing when none need research. The demand module can also support earlier screening as a standalone evidence tool; it cannot award that stage's YES.
 
+The route/channel check is a separate optional tool, not a fifth required module. Use it only when requested after P2-5, with actual P2-4/P2-5 records. It returns at most 500 words, reuses the existing base case and compares only relevant alternatives without fresh discovery by default. The controller saves the findings under P2-5 and keeps P2-6 next; ordinary CONTINUE skips the optional check. It cannot switch the selected offer/channel, approve contact/spending or replace final decision gates. In another chat, attach this tool and the actual relevant state/exports; a filename or source-ID list is insufficient.
+
 ## How to run
 
-For the staged workflow, supply the main Individual Prompt 2 and these four files in a browsing-enabled chat. An agent with workspace access can read the modules at their assigned stage. ChatGPT cannot open a local path just because the prompt names it: attach the files at the start, or supply a requested module when needed. The controller discloses missing modules and follows its own available standards without pretending the missing file was read.
+For the staged workflow, supply the main Individual Prompt 2 and the four required module files listed above in a browsing-enabled chat; attach the optional route/channel tool only when requested. An agent with workspace access can read the modules at their assigned stage. ChatGPT cannot open a local path just because the prompt names it: attach the files at the start, or supply a requested module when needed. The controller discloses missing modules and follows its own available standards without pretending the missing file was read.
 
 Prompt 2's HTML delivery revision changes only final presentation: P2-8 supplies one validated HTML file containing both complete tables and identical Notes, with a short chat checkpoint instead of compulsory duplicate tables. Research-state checkpoints remain workbook-first with the existing JSON/text fallbacks, backups, preservation and read-back checks. HTML is not a replacement memory file. Extra formatted spreadsheets or external working-sheet writes require an explicit request; the normal research-state workbook still saves as before.
 
@@ -46,7 +49,7 @@ For standalone module use, provide the latest applicable state or actual product
 
 ## Current methodology
 
-Individual Prompt 2 execution is v1.6. Qualitative public-market traction replaces the numerical Demand Index: ENCOURAGING / MIXED / WEAK / UNASSESSABLE with facts and separate HIGH/MEDIUM/LOW evidence confidence. UAE is the default launch market; disclose actual country/model and current/historical scope. Regional storefront feedback may be MARKETPLACE-ASSOCIATED without proving buyer residency; explicitly global/imported pools are not GCC purchasing. One credible activity source can justify research; independent corroboration strengthens confidence rather than satisfying a fixed quota. Missing GCC UGC is not a traction/confidence penalty. Relevant inspected creative demonstrations remain part of U1, including international/editorial/brand evidence with limits disclosed.
+Individual Prompt 2 execution is v1.11.2. Qualitative public-market traction replaces the numerical Demand Index: ENCOURAGING / MIXED / WEAK / UNASSESSABLE with facts and separate HIGH/MEDIUM/LOW evidence confidence. UAE is the default launch market; disclose actual country/model and current/historical scope. Regional storefront feedback may be MARKETPLACE-ASSOCIATED without proving buyer residency; explicitly global/imported pools are not GCC purchasing. One credible activity source can justify research; independent corroboration strengthens confidence rather than satisfying a fixed quota. Missing GCC UGC is not a traction/confidence penalty. Relevant inspected creative demonstrations remain part of U1, including international/editorial/brand evidence with limits disclosed.
 
 Sample readiness retains 15 core items, 80% core minimum and all financial/safety/supplier entry gates. D1/D2 require a market case adequate for a bounded sample, with scope, confidence and UAE validation; an ENCOURAGING label alone does not approve SAMPLE. Resolve named UAE demand/fit dependencies before a UAE commercial pilot. Commercial weights remain creative 15, economics 30, competition 10 and supplier/execution 25, totalling 80 with no redistribution or normalization to /100. Keep the qualitative demand case separate. Preserve historical scores/denominators; formatting does not recalculate them. Detailed stages, Notes and both exports remain intact.
 

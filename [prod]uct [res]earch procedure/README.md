@@ -26,6 +26,8 @@ Identity > Market/reviews > Demand/UGC > Suppliers > Economics/risks
  > Gap audit/closure > Final decision > Notes/exports
 ```
 
+When requested after P2-5, use the [Sourcing Route and Channel Viability Check](optional-tools/Sourcing-Route-and-Channel-Viability-Check.md) before P2-6. It reuses supplier/economics records to compare up to four relevant combinations in at most 500 words, not another full research stage. Ordinary CONTINUE still goes directly to P2-6. The P2-4 branded-route coverage check is bounded; a supplier inquiry lead is not a confirmed wholesale offer. Selected models/channels, detailed scenarios, save points and approval gates remain protected.
+
 ## Connected stage runs
 
 For new problem-led candidates, use [Organic-First Product Discovery](GCC-Organic-First-Product-Discovery.md) as a self-contained alternative entry point. The workspace v1.2 preserves the supplied v1.1 three-circle method and inquiry/sourcing qualification levels, adding explicit pauses, response budgets, saved records and dated currency conversions. No initial product list is required: discover up to five leads, check up to two per reply and report one strongest prospect. Reply CONTINUE for the next unit; provide supplier responses with REASSESS [opportunity ID]. Level 1 supports an inquiry, Level 2 prioritizes deep research, and neither approves purchase. A user-selected Level 1 candidate may still enter Prompt 2 with its actual evidence and gaps. Do not automatically combine this route with Quick Inquiry or the full discovery chain.
@@ -67,7 +69,7 @@ The following table lists the underlying methods, which can also be run separate
 | 1B | `GCC-UGC-Prompt-1B-Full-Screening-and-Decision-Completion-FINAL.md` | v1.1; staged execution | Group up to 5 prepared; market/feasibility units up to 2 per response, then final table |
 | Light inquiry screen | `GCC-15-Product-Quick-Inquiry-Screen.md` | v1.0; self-contained; no scores or sample approval | Normally 15 supplied products; 3 per response, then final inquiry shortlist |
 | Optional archived supplied-list screening | `archive/GCC-15-Product-Staged-Screening-Plain-Output.md` | Execution 1.5; retained reference, not required alongside Quick Inquiry | Normally 15 supplied products; research groups up to 5, conditional recovery up to 2, with pauses |
-| Prompt 2 | `[light]individual-prod-two-col-markdown-table-after-research-FINAL.md` | v1.11.1 HTML delivery only; workbook-first checkpoint saving and research/scoring methods unchanged | One product; one checkpointed stage per response; accepts 1B, approved 2A, selected staged record or direct user selection |
+| Prompt 2 | `[light]individual-prod-two-col-markdown-table-after-research-FINAL.md` | v1.11.2 bounded branded-sourcing coverage and optional route/channel check; detailed economics, HTML delivery, state saving and gates retained | One product; one checkpointed stage per response; accepts 1B, approved 2A, selected staged record or direct user selection |
 | Optional 2A | `GCC-UGC-Prompt-2A-Quick-Competitor-Opportunity-Validation-v1.0.md` | v1.0 | One alternative; quick check only |
 | Stage 3 | `Stage-3-Supplier-and-Sample-Validation.md` | Existing workspace version | One SAMPLE product; physical evidence required |
 
@@ -93,7 +95,7 @@ Download checkpoint versions when supplied. Reattach the latest if the agent can
 
 ## Supporting documents and preserved files
 
-- `optional-tools/README.md` maps four separate supporting modules to the staged Prompt 2: demand/UGC, gap audit/closure, decision summary and Notes. They also work independently for later updates. Attach the files in chats without workspace access; a local filename alone does not supply module content.
+- `optional-tools/README.md` maps four required supporting modules to the staged Prompt 2: demand/UGC, gap audit/closure, decision summary and Notes, plus a separate optional route/channel check after P2-5. They also work independently for later updates. Attach required modules and any requested optional tool in chats without workspace access; a local filename alone does not supply module content.
 - `GCC-Selection-Sheet-and-Competitor-Opportunity-Tracker-Spec-v1.0.md` describes a future workbook update. No XLSX or Google Drive files were changed by this integration.
 - `archive/2026-11-18-before-link-and-handoff-fixes/` contains exact backups of the seven replaced workspace documents.
 - `archive/2026-11-18-reference-inputs/` contains untouched copies of all nine supplied reference documents, including the upstream revision notes. Their statements about workbook audits are upstream claims, not independently verified results of this integration.
