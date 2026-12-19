@@ -1,6 +1,6 @@
 # Stage 3: Supplier and Sample Validation
 
-Use this file only after a product passes Stage 2 and receives a **SAMPLE** decision.
+Use this file only after the current Prompt 2 assessment records **Opportunity verdict: YES** and separate **Sample readiness: APPROVED**, with the entry evidence below. YES alone means worth pursuing, not permission to order a sample or inventory.
 
 Stage 3 answers one practical question:
 
@@ -12,17 +12,19 @@ Do not recommend inventory from supplier photos, marketplace reviews, or a high 
 
 Complete this checklist before beginning Stage 3 supplier/sample validation:
 
-Non-binding requests for resale eligibility, MOQ, written prices, shipping or documents may occur earlier, with explicit user authorization, to close screening/Prompt 2 gaps. Reuse those responses here; they do not grant SAMPLE or clear any entry, payment, physical-test or pilot gate. This file's SAMPLE entry requirement does not prohibit earlier information requests. Contact permission never authorizes an order, deposit or other commitment.
+Non-binding requests for resale eligibility, MOQ, written prices, shipping or documents may occur earlier, with explicit user authorization, to close screening/Prompt 2 gaps. Reuse those responses here; they do not approve sample readiness or clear any entry, payment, physical-test or pilot gate. The sample-readiness entry requirement does not prohibit earlier information requests. Contact permission never authorizes an order, deposit or other commitment.
+
+Reopen the current two-field P2-7 assessment and its gate references before entry; a label alone is insufficient. Legacy SAMPLE / RESEARCH MORE / HOLD / DROP records remain historical. If a current assessment is missing, return for an authorized targeted P2-7 reassessment using existing evidence, not automatic conversion from legacy SAMPLE or an upstream YES. Do not restart research or rewrite historical rows merely to change labels.
 
 - [ ] Stage 2 individual product export is complete.
 - [ ] Stage 2 detailed evidence report is complete.
 - [ ] No critical safety or compliance gate has failed.
-- [ ] The product has a plausible base-case contribution after variable costs.
+- [ ] The product has credible positive base-case contribution after variable costs and a stated plausible advertising CAC, on the recorded order/tax basis.
 - [ ] The target country, channel, fulfilment model, and test budget are known.
 - [ ] The exact product variant or specification to request is defined.
 - [ ] The sample pass/fail criteria are written before the sample arrives.
 
-If any critical item is missing, mark the product **RESEARCH MORE** instead of moving forward blindly.
+If any critical item is missing, sample readiness is **PENDING**, or **BLOCKED** for a confirmed critical failure or credible unresolved serious safety concern. Do not proceed. Reassess the opportunity verdict only when the underlying evidence warrants it; a missing quote need not erase otherwise supported potential. Payment, physical-test, pilot and shipment-release approvals remain separate.
 
 ## 1. Product and test brief
 
@@ -39,7 +41,8 @@ If any critical item is missing, mark the product **RESEARCH MORE** instead of m
 | Maximum acceptable delivery time |  |
 | Test budget |  |
 | Required sample quantity |  |
-| Stage 2 decision | SAMPLE |
+| Stage 2 opportunity verdict | YES, with dated reason/scope and source record |
+| Stage 2 sample readiness | APPROVED, with current gate evidence; not payment approval |
 | Stage 2 score |  |
 | Stage 2 confidence |  |
 | Research date |  |

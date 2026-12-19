@@ -53,9 +53,11 @@ The original stage files remain the methodology and can still be run separately 
 
 ## Optional Comparison After Prompt 2 Economics
 
-After P2-5, attach or paste the [Sourcing Route and Channel Viability Check](<./[prod]uct [res]earch procedure/optional-tools/Sourcing-Route-and-Channel-Viability-Check.md>) and ask: `Run this optional comparison using our actual P2-4/P2-5 records. Keep the selected offer and channel unchanged; retain P2-6 as the next stage.` Supply the latest state or actual records if they are unavailable. It handles one product, up to four relevant route/channel combinations and at most 500 output words, without another full supplier search or three new scenarios per route. If you do not request it, ordinary CONTINUE proceeds directly to P2-6.
+After P2-5, attach or paste the [Sourcing Route and Channel Viability Check](<./[prod]uct [res]earch procedure/optional-tools/[Sourcing]-Route-and-Channel-Viability-Check.md>) and ask: `Run this optional comparison using our actual P2-4/P2-5 records. Keep the selected offer and channel unchanged; retain P2-6 as the next stage.` Supply the latest state or actual records if they are unavailable. It handles one product, up to four relevant route/channel combinations and at most 500 output words, without another full supplier search or three new scenarios per route. If you do not request it, ordinary CONTINUE proceeds directly to P2-6.
 
 Wholesale versus retail describes purchasing; both can support branded resale. Noon versus your website describes selling. OEM/private label changes the intended offer and requires your approval and revalidation. The check may identify a conditional affordable buying price while an actual quote remains UNKNOWN; that ceiling is not a supplier offer or permission to order. Resolve named gaps through P2-6, then make the final decision at P2-7 under the existing gates.
+
+P2-4 labels every supplier lead with Supplier Type, Authorization and Price Basis and publishes a seven-row route ledger: R1 brand-direct, R2 authorized distributor, R3 independent branded wholesaler, R4 generic wholesaler/importer, R5 factory catalogue product, R6 customized manufacturing and R7 retail/corporate bulk. Every route has an applicability reason and coverage status; relevant routes receive an actual check or targeted attempt, not an assumed CHECKED label. Reuse existing evidence, then at most one targeted query per applicable uncovered route, maximum seven for the initial coverage pass across continuations. Unattempted applicable routes keep P2-4 unfinished unless you explicitly choose to proceed/park; private quotations can remain pending. All seven are accounted for, but irrelevant or unapproved sourcing branches are not forced. The later optional check reuses these records. Keep it separate: supplier discovery belongs in P2-4, while route/channel calculations use P2-5 findings. No extra column is added to the final 11-column sheet.
 
 ## Keeping Research Between Steps
 
@@ -103,8 +105,14 @@ Only Prompt 2's final presentation changes: P2-8 now delivers one validated, lin
 | Evidence Gap Closure Tool | 1 product | Research specific missing or unverified evidence |
 | Product Decision Summary Tool | 1 product | Produce a short final decision summary |
 | Standardized Notes Tool | 1 product | Convert research into consistent compact notes |
-| Stage 3 - Supplier and Sample Validation | 1 SAMPLE product | Verify the supplier, order and test a sample, and update economics |
+| Stage 3 - Supplier and Sample Validation | 1 product with current opportunity YES and sample readiness APPROVED | Verify the supplier, order and test a sample, and update economics; YES alone cannot enter |
 | Pilot or Stage 4 Testing | 1 product or test | Run a controlled pilot and review real performance |
+
+## Reading Prompt 2 Decisions
+
+P2-7 now answers two separate questions. Opportunity **YES - PURSUE / MAYBE - CLARIFY / NO - DO NOT PURSUE** says whether the defined opportunity merits further effort. **Sample readiness: APPROVED / PENDING / BLOCKED / NOT ASSESSED** says whether the unchanged sample-entry checks pass. A supported YES with PENDING normally means obtain the named supplier terms or validate a cost first; it is not proven profitability, contact permission or purchase approval. Only YES plus APPROVED with gate evidence proceeds to Stage 3 validation. All payment, physical-test, pilot and shipment-release checks remain.
+
+The final Research Decision cell contains both fields, for example `YES - PURSUE; Sample readiness: PENDING - wholesale quotation needed`. The same values appear in complete B/C tables and Notes; no new spreadsheet column is added. Unknown inputs do not become zero, unsupported discounts do not become quotes, and isolated ordinary negative reviews do not automatically mean NO. Legacy SAMPLE / RESEARCH MORE / HOLD / DROP records remain historical; request a targeted P2-7 reassessment before a new-format export or Stage 3 entry rather than converting them automatically or restarting research.
 
 ## Reading Demand Results
 

@@ -1,7 +1,7 @@
 # Prompt 2: Individual Product Deep Research and Sheet Update
 
-**Version:** 1.11.2
-**Revises:** v1.11.1; adds a bounded branded-supplier coverage check at P2-4 and an optional light sourcing-route/channel comparison after P2-5. Detailed economics, workbook-first research-state saving and fallbacks, HTML delivery, Notes, B/C parity, scoring and approval gates remain unchanged. This does not restore the previously withdrawn v1.12/v1.13 changes.
+**Version:** 1.11.7
+**Revises:** v1.11.6; clarifies P2-5 order outcomes, shipping receipts/costs, applicable operating costs, calculation/rerun checks and a brief cash-feasibility line. The three economic scenarios, opportunity verdict/sample-readiness separation, approval gates, seven-route checks, quotation pause, stage budgets, state protocol, Notes structure and B/C parity remain. No opportunity YES establishes profit or authorizes a transaction. This does not restore the previously withdrawn v1.12/v1.13 changes.
 
 ## Purpose
 
@@ -24,15 +24,17 @@ Run only ONE stage per response. Start at P2-1, publish its actual findings and 
 | P2-1 Identity and intake | Actual entry record, original/current URL, model/variant, dated identity check, original-claim audit, target country/channel and missing business inputs | Main prompt identity rules |
 | P2-2 Market and customer reviews | Competitor comparison, country-tagged GCC buying evidence, positive and negative review themes, relevant Reddit/forum customer insights, quality concerns and positioning gap | Main competitor and marketplace tasks |
 | P2-3 Demand and UGC | Four evidence layers, source records, qualitative traction/facts, evidence confidence, GCC scope, UAE validation and separate creative support and compact creative proposals | `optional-tools/[UGC]-Search-and-Demand-Validation.md` |
-| P2-4 Supplier comparison | Direct leads, bounded branded-route coverage where applicable, specification comparison, exact-variant price/MOQ/tiers, shipping/lead-time basis, supplier claims and quote/document gaps | Main supplier tasks |
+| P2-4 Supplier comparison | Seven-route applicability/coverage ledger; direct leads with explicit Supplier Type, Authorization and Price Basis; specification comparison, price/MOQ/shipping gaps and a compact inquiry next action | Main supplier tasks |
 | P2-5 Economics and risks | Conservative/base/optimistic order economics, input sources/ranges, break-even measures, price/CAC/shipping/return sensitivities, risk gates and proposed sample test criteria | Main economics and compliance tasks |
-| P2-6 Evidence-gap closure | Audit all 15 core items; research up to three decision-changing gaps, update affected inputs and list unresolved dependencies | `optional-tools/[Evidence-Gap]-Closure.md` |
-| P2-7 Final decision | Current 15-item coverage ledger, qualitative traction/limits, four commercial ratings/points out of 80, confidence, gate references, canonical decision and short explanation | Main decision rules, then `optional-tools/Product-[Decision]-Summary.md` |
+| P2-6 Evidence-gap closure | Audit all 15 core items; research up to three decision-changing public gaps, route private-data gaps to a named request, update affected inputs and list unresolved dependencies | `optional-tools/[Evidence-Gap]-Closure.md` |
+| P2-7 Final decision | YES / MAYBE / NO opportunity verdict plus separate sample readiness; current 15-item coverage ledger, qualitative traction/limits, four commercial ratings/points out of 80, confidence, gate references and short next-action explanation | Main decision rules, then `optional-tools/Product-[Decision]-Summary.md` |
 | P2-8 Notes and exports | Final Notes, complete vertical B and horizontal 11-column C in one validated HTML export, plus Stage 3 handoff/readiness and the normal research-state checkpoint | `optional-tools/Standardized-[Notes].md` and Outputs B/C |
 
-The tasks below define research standards; they are not instructions to execute every task in the first response. Output A is the cumulative published record from P2-1 through P2-7. Produce Outputs B/C only at P2-8. Before P2-7, label assessments PROVISIONAL / FINAL DECISION PENDING and never grant SAMPLE. A documented disqualifying finding may end research early with a sourced DROP and checkpoint; do not perform unnecessary remaining research. Ask whether to prepare exports. Final scoring cannot be inferred from unfinished stages.
+The tasks below define research standards; they are not instructions to execute every task in the first response. Output A is the cumulative published record from P2-1 through P2-7. Produce Outputs B/C only at P2-8. Before P2-7, label assessments PROVISIONAL / FINAL DECISION PENDING and never approve sample readiness. A documented disqualifying finding may end research early with a sourced NO, separate sample-readiness status and checkpoint; do not perform unnecessary remaining research. Ask whether to prepare exports. Final scoring cannot be inferred from unfinished stages.
 
-After P2-8, report COMPLETE with unresolved later-stage actions. Do not ask for a nonexistent P2-9 or start Stage 3 automatically. For an early DROP, format only supported findings and mark skipped research NOT ASSESSED; no fabricated score or completed checklist.
+After P2-8, report COMPLETE with unresolved later-stage actions. Do not ask for a nonexistent P2-9 or start Stage 3 automatically. For an early NO, format only supported findings and mark skipped research NOT ASSESSED; no fabricated score or completed checklist.
+
+At the P2-4 checkpoint, offer the normal CONTINUE to P2-5 plus `WAIT FOR QUOTE` when a supplier request is the useful next action. CONTINUE still runs P2-5 with the existing evidence/illustration rules; a quotation is not required merely to continue research. WAIT FOR QUOTE pauses the run, records the missing terms and owner, and keeps P2-5 queued without starting it. It does not authorize contact. Supplied terms trigger a dated P2-4 update and affected results marked STALE; then ask to continue to the queued stage. Do not restart earlier research or treat silence as a refusal.
 
 ### Using the separate modules
 
@@ -40,9 +42,11 @@ The supporting files remain separate. Their relevant functions are required at t
 
 For a local agent, read the named module when its stage is reached. In a chat without workspace access, attach this prompt and the four module files at the start, or supply each module when requested. A local filename is not accessible merely because it appears in this prompt. If a module is absent, report MODULE NOT PROVIDED, execute the corresponding standards already specified here, and mark that its additional instructions were not applied; never pretend to have read it. Missing instructions needed for a defensible decision remain a dependency. No automatic merge or invented module contents.
 
-Pass only the active Product ID, exact variant/country, actual source records loaded from state, latest relevant findings and the named question to a module. In staged use, this controller determines timing, output and state-file writes: modules return findings/changes without creating competing file versions. They cannot independently approve SAMPLE, restart research, generate all exports or advance the next stage. Standalone module behavior remains available when the user requests it separately.
+Pass only the active Product ID, exact variant/country, actual source records loaded from state, latest relevant findings and the named question to a module. In staged use, this controller determines timing, output and state-file writes: modules return findings/changes without creating competing file versions. They cannot independently approve a sample, restart research, generate all exports or advance the next stage. Standalone module behavior remains available when the user requests it separately.
 
-Optional after P2-5: when the user requests a route comparison, use `optional-tools/Sourcing-Route-and-Channel-Viability-Check.md` with the actual P2-4/P2-5 records. It compares up to four relevant offer/sourcing-route/sales-channel combinations without replacing the three economic scenarios, selecting a new offer or granting a final decision. It is not a fifth required module or an automatic extra stage; supply its contents separately in chats without workspace access. This controller saves the returned comparison under P2-5, preserves the selected model and earlier inputs, and retains P2-6 as the scheduled next stage. If unfinished, resume the comparison first; if complete, ask to proceed to P2-6 and wait. CONTINUE alone after ordinary P2-5 still advances directly to P2-6. Carry named gaps into that existing stage without resetting its research allowance.
+At P2-6, classify gaps before browsing. If prior work establishes that a gap needs supplier/user input or physical testing rather than another public lookup, mark EXTERNAL INPUT NEEDED and specify the request, recipient/owner and timing immediately. Examples include unpublished trade terms, account-specific reseller eligibility, unavailable documents, an owner decision or a sample test. Do not repeat public searches merely to fill that item. Browse a named unresolved public-source question, including a genuinely missing supplier-route check, within the existing allowance; do not restart P2-4 or make up terms. The full 15-item audit remains required. An unanswered request stays unresolved, not a rejection or approval. This controller rule governs staged use of the gap module; its standalone instructions are unchanged.
+
+Optional after P2-5: when the user requests a route comparison, use `optional-tools/[Sourcing]-Route-and-Channel-Viability-Check.md` with the actual P2-4/P2-5 records. It compares up to four relevant offer/sourcing-route/sales-channel combinations without replacing the three economic scenarios, selecting a new offer or granting a final decision. It is not a fifth required module or an automatic extra stage; supply its contents separately in chats without workspace access. This controller saves the returned comparison under P2-5, preserves the selected model and earlier inputs, and retains P2-6 as the scheduled next stage. If unfinished, resume the comparison first; if complete, ask to proceed to P2-6 and wait. CONTINUE alone after ordinary P2-5 still advances directly to P2-6. Carry named gaps into that existing stage without resetting its research allowance.
 
 ### Compact output and checkpoint contract
 
@@ -164,9 +168,10 @@ itself is a comparable product, use its own direct page and keep its
 
 If no qualifying direct page can establish product identity after a
 reasonable search, do not proceed as though the identity is verified:
-record the gate as FAIL, explain the missing direct page, and use `DROP`
-when the product cannot be established, or `HOLD` / `RESEARCH MORE` only
-when a specific temporary access dependency can be resolved. Do not
+record the gate as FAIL, explain the missing direct page, and use `NO`
+when the product cannot be established, or `MAYBE` with a named access
+dependency and next action when it can be resolved. Sample readiness
+cannot be APPROVED while identity is unresolved. Do not
 assign or reuse a different Product ID to conceal an identity change.
 
 ### Retail reference and intended sourcing model
@@ -216,7 +221,7 @@ At P2-2, prioritize Reddit and product-relevant consumer forums when customer pr
 
 Inspect original posts/comments and record permalink, author/date, product/problem match, actual claim, purchase/use status, geographic basis and commercial-involvement limits in the existing source register. Reddit is not automatically authentic; paid/affiliate or brand content is not independent organic evidence. Recommendations, upvotes and purchase intentions are not purchases. International experiences can inform customer needs, not confirmed GCC buying; subreddit membership or language alone does not establish buyer geography. A single account does not establish a recurring complaint or a population defect rate.
 
-Use findings in the existing customer/problem, differentiation, risk and proposed-improvement records, not another report. Keep untested benefits PROPOSED. Missing or inaccessible Reddit content is a disclosed limitation, not an automatic traction downgrade or SAMPLE veto. P2-3 reuses these findings without repeating the lookup unless a named decision-changing gap remains within the existing limits.
+Use findings in the existing customer/problem, differentiation, risk and proposed-improvement records, not another report. Keep untested benefits PROPOSED. Missing or inaccessible Reddit content is a disclosed limitation, not an automatic traction downgrade or sample-approval veto. P2-3 reuses these findings without repeating the lookup unless a named decision-changing gap remains within the existing limits.
 
 ### 3. Supplier deep research
 
@@ -235,16 +240,60 @@ record:
 - Packaging, customization, and documentation.
 - Warranty, defect, replacement, and after-sales terms.
 
-Choose routes appropriate to the business model. For branded resale, prioritize the brand's distributor/dealer programme and supported authorized supply; a similar-looking OEM offer is not the branded model. For private label, compare manufacturers against required specifications without borrowing the branded reference's sales/performance claims. Record seller role, authorization evidence, exact variant/quantity tier and quote dependencies. A programme verifies an inquiry route, not an exact-SKU price, factory identity or a shipping commitment. Do not substitute retail-to-retail price differences for wholesale economics. Missing quotations may be acceptable at screening, but the SAMPLE requirements below still need supported price and cost inputs or defensible bounded estimates.
+Every P2-4 supplier comparison row must visibly include the following three labels, as dedicated columns or clearly labelled values within existing cells. Do not bury them in general commentary or add columns to the final 11-column sheet:
 
-For branded products at P2-4, check route coverage within the existing comparison: first official brand/category distributor or dealer routes, then target-country wholesalers/importers/trade suppliers and relevant retailer corporate/B2B routes. Search the exact model and regional suffix within these routes; do not fill the comparison with unrelated OEMs or retail offers and call branded sourcing complete. Reuse captured sources; allow at most three focused source-finding queries total for this coverage check, not per route or country. Stop earlier when a credible exact-product inquiry route is captured and no named decision-changing coverage gap remains. Other-GCC/international expansion is conditional on an unresolved material gap, not a compulsory six-country sweep.
+- **Supplier Type:** DISTRIBUTOR, WHOLESALER, RETAILER, IMPORTER / TRADER, MANUFACTURER / OEM or UNVERIFIED LEAD, with the supporting reference. Multiple roles are allowed only when supported. A retailer with a corporate/B2B contact remains RETAILER with a B2B inquiry route unless trade-supply evidence supports another role.
+- **Authorization:** VERIFIED with independent brand/authority confirmation or verifiable authorization documentation; SUPPLIER-CLAIMED; NOT VERIFIED; or NOT APPLICABLE with a reason when branded authorization is irrelevant. Give the source/date and country/category scope where known. Missing proof is NOT VERIFIED, not NOT APPLICABLE; a seller role or brand logo alone does not verify authorization.
+- **Price Basis:** label each available amount RETAIL, ADVERTISED TRADE PRICE, WHOLESALE QUOTATION or INDICATIVE OEM PRICE, or state QUOTATION PENDING for a missing trade price. Identify the exact branded SKU versus a comparable OEM offer, amount/currency, quantity/MOQ, source/date, quoted/advertised/estimated status and VAT/inclusion basis when known. Preserve a known retail price alongside a pending wholesale quote. Distributor status does not make its displayed price wholesale; a quotation does not prove brand authorization, affordability or landed cost.
 
-Record coverage as CHECKED with source references and outcome, NOT VERIFIED after an unsuccessful check, or NOT ASSESSED with a reason; these are search-coverage labels, not supplier approvals. Distinguish supplier-claimed from independently supported authorization, including country/category scope. A brand logo, directory entry, corporate contact or B2B account does not confirm exact-SKU stock, reseller eligibility, a wholesale discount or acceptable MOQ. Preserve unresolved quote/terms dependencies and route-specific refusals. Later leads update P2-4 with dated corrections and affected economics marked STALE; do not erase earlier findings. Retail purchase and wholesale purchase can serve the same branded-resale model; they are not sequential business models. A failed supplier/route does not by itself reject every sourcing opportunity or require indefinite searching before HOLD or DROP.
+Reuse these labels and their limitations in the existing saved supplier records and any later route comparison. They clarify findings within the current P2-4 budget; they do not add a report, research quota, quotation prerequisite or approval gate.
+
+Choose routes appropriate to the business model. For branded resale, prioritize the brand's distributor/dealer programme and supported authorized supply; a similar-looking OEM offer is not the branded model. For private label, compare manufacturers and relevant generic wholesalers/importers against required specifications without borrowing the branded reference's sales/performance claims. Branded authorization is not proof of affordability; generic/OEM supply is not automatically counterfeit or unreliable. Assess provenance, exact specifications, documentation, MOQ/cash exposure, logistics and actual terms. B2B means a business customer relationship, not a guaranteed wholesale price or reseller programme. Record seller role, authorization evidence, exact variant/quantity tier and quote dependencies. A programme verifies an inquiry route, not an exact-SKU price, factory identity or a shipping commitment. Do not substitute retail-to-retail price differences for wholesale economics. Missing quotations may be acceptable at screening, but the sample-entry requirements below still need supported price and cost inputs or defensible bounded estimates.
+
+### Seven-route coverage check
+
+Account for every route below at P2-4; do not silently substitute a few supplier names for route coverage. These are purchasing routes, not seven mandatory suppliers or seven business models.
+
+| Route ID | Purchasing route | What to check |
+|---|---|---|
+| R1 | Brand-direct trade/reseller account | The brand's own business-sales, dealer or reseller-account route; exact model/category coverage and account eligibility. Do not substitute an appointed distributor or an unbranded factory for a direct brand relationship. |
+| R2 | Authorized distributor | A brand-appointed supply route for the target country/category; authorization evidence, exact-model availability and trade-term dependencies. A claimed appointment is not independently verified authorization. |
+| R3 | Independent branded wholesaler | A business reselling existing branded stock without necessarily being appointed by the brand; product provenance, exact variant, reseller terms and regional warranty. Neither appointment nor counterfeit status follows merely from this role. |
+| R4 | Generic wholesaler/importer | Existing unbranded stock from a wholesaler, importer or trader; location, specification fit, opening quantity and delivery basis. A trader is not automatically the manufacturer. |
+| R5 | Factory's existing catalogue product | A manufacturer's existing ready-made model, optionally with supported private labelling; exact specifications, standard MOQ and available sample. Check existing products before proposing development from scratch. |
+| R6 | Customized manufacturing | Supplier capability to adapt or build the proposed product; customization scope, tooling/development costs, MOQ, lead time and safety implications. Do not invent capabilities or assume customization is necessary. |
+| R7 | Retail purchase / corporate bulk | Ordinary retail stock and any separately evidenced corporate/bulk department; retail price, exact SKU and potential reseller/volume terms. A business account or bulk enquiry does not prove wholesale pricing. |
+
+First label each route APPLICABLE, NOT APPLICABLE or UNDECIDED for the recorded intended offer. Branded resale normally makes R1/R2/R3/R7 applicable; generic/private-label sourcing normally makes R4/R5 applicable, plus R7 when retail sourcing is genuinely being considered. R6 is applicable when adaptation/custom development is part of the user-approved scope or explicitly requested investigation. State a reason for every excluded or undecided route. An undecided sourcing model remains UNDECIDED; do not silently choose one. Private terms, blocked access, no search results or an inconvenient MOQ do not by themselves make a route NOT APPLICABLE. Potential alternatives may be recorded as proposed investigations, but changing the intended offer still requires the existing explicit user approval and targeted revalidation.
+
+Reuse relevant source records first. For each APPLICABLE route not already supported by an inspected source, make at most one focused source-finding query and inspect promising direct destinations. Search the exact model/regional suffix for branded routes, or required function/specifications for generic/OEM routes. This replaces the former shared three-query coverage cap: maximum seven route queries for the initial P2-4 coverage pass in total, not per country or response. One query/source may cover several routes when it actually supports each; do not repeat it or count one supplier as several independent leads. Prioritize the launch country and relevant brand/category contacts; other-GCC/international expansion is conditional on a named gap, not a compulsory six-country sweep. This is a bounded public check, not proof that every supplier has been found or permission to contact anyone.
+
+Publish exactly seven concise ledger rows, one each for R1-R7, within P2-4's existing 900-word budget alongside its supplier comparison and next-action lines:
+
+| Route | Applicability and reason | Coverage status | Finding / lead, source reference and remaining action |
+|---|---|---|---|
+
+Use CHECKED only after inspecting a relevant destination or supplied document and recording what it establishes, its date and exact-product/category scope. A company/category contact may establish an inquiry route while exact stock, private terms and authorization remain unverified. Use NOT VERIFIED when an actual targeted attempt cannot verify a route/lead; retain the attempted query/date, access limits and outcome in the existing records. Use NOT ASSESSED when no check occurred, with the reason and remaining route ID. For an excluded route, use NOT APPLICABLE in both applicability and coverage, with its scope reason. UNDECIDED applicability stays explicit and its required scope decision is a dependency, not completed research. A negative or blocked result does not establish that supply is impossible.
+
+Do not mark coverage complete or advance past P2-4 with unattempted APPLICABLE routes unless the user explicitly elects to proceed or park; preserve any such exception as NOT ASSESSED with the user's choice. If interrupted, checkpoint attempted/remaining route IDs and queries used, then resume the unfinished P2-4 check on CONTINUE without resetting the query allowance. An attempted but NOT VERIFIED route can finish the bounded public check with a named follow-up; it does not require endless browsing or a private quotation to complete P2-4. All-seven accounting is mandatory; all-seven applicability or successful supplier discovery is not.
+
+These are route-coverage labels, not supplier approvals. Preserve each lead's separate Supplier Type, Authorization and Price Basis. A brand logo, directory entry or B2B contact does not confirm exact-SKU stock, reseller eligibility, discounts or MOQ. Preserve unresolved quote/terms dependencies and route-specific refusals. Later leads update P2-4 with dated corrections and affected economics marked STALE; do not erase earlier findings. A failed supplier/route does not by itself reject every opportunity or require indefinite searching before parking or a scoped NO. The optional post-P2-5 sourcing tool reuses this ledger; do not run it automatically or calculate seven new financial models here.
 
 Compare competitor specifications against supplier specifications field
 by field. Mark each field **match**, **difference**, or **unknown**.
 
 For an OEM opportunity, record useful improvements linked to observed customer needs/complaints as PROPOSED, not proven benefits. Check supplier capability, sample availability, MOQ, tooling/customization cost, lead time and safety implications; unknowns become quote/test questions. Similar looks, extra features or a low headline price do not establish equivalence, usefulness or a viable sourcing route. Rank leads by specification fit, credibility and budget/logistics compatibility, not price/MOQ alone. Seek non-binding quotations only with user authorization; contact permission is not purchase permission.
+
+### Supplier next action
+
+End P2-4 with these four short labelled lines, within its existing 900-word budget; reuse the comparison rather than adding another supplier report:
+
+- **Sourcing basis:** intended model, purchasing route and sales channel; keep undecided inputs explicit. Branded wholesale and branded retail purchasing are routes within branded resale, not successive business models.
+- **Best lead:** strongest relevant supplier/contact source and exact/comparable scope, or NONE VERIFIED WITHIN THIS SEARCH. A company/category contact can merit an exact-model enquiry without proving stock or authorization.
+- **Terms needed:** the decision-changing quote, quantity/MOQ, shipping, resale-eligibility or document questions for that lead; distinguish known retail prices from missing trade terms.
+- **Next action:** INQUIRE when a relevant identifiable commercial contact and a defensible reason to investigate exist, with no known disqualifying issue; CLARIFY when a named missing fact prevents a useful targeted request; or PARK when no credible route was captured within the search limit, a material constraint blocks progress, or the user chooses to stop spending effort. State the reason and what would permit reconsideration. These are effort recommendations, not new Prompt 2 decisions or approvals.
+
+A missing public wholesale price, unknown MOQ or incomplete cost model is not by itself a reason to withhold a non-binding information request: obtaining those terms may be its purpose. A calculated buying ceiling is useful when available, not a prerequisite for asking. No verified online route means unverified sourcing, not proof that supply is impossible or that a profitable discount exists. Recommend the strongest relevant lead first; do not require contacting every lead. Contact requires explicit user authorization; record approved recipients and any user-agreed effort/follow-up limit. Respect a decision to park without exhaustive supplier chasing. Inquiry readiness never grants sample, payment or inventory approval.
 
 ### 4. UGC and demand research
 
@@ -278,7 +327,7 @@ Buying-evidence collection order within the shared demand-search budget: inspect
 
 If only private evidence can close a decision-changing gap, record a redacted merchant-record request, owner and timing as EXTERNAL INPUT NEEDED; do not contact anyone automatically. Specify SKU, country, period, units versus orders, returns/cancellations basis and wholesale shipments versus end-customer sales. Supplier assertions remain SUPPLIER-REPORTED, not independent consumer-demand proof. Private documentation is not mandatory when public evidence already supports the decision. Keep buying activity, satisfaction/quality and creative popularity separate.
 
-For a defensible research case, seek relevant exact-product or justified direct-comparable purchasing/customer activity and explain its GCC/UAE relevance. One credible source can justify continued commercial investigation; two independent signals strengthen confidence, not a mandatory source quota. Record marketplace-associated geography honestly when buyer countries are undisclosed. Explicit international/global pools support a transfer hypothesis, not confirmed GCC purchases. A promising research case is not SAMPLE approval; apply the sample-entry checks separately.
+For a defensible research case, seek relevant exact-product or justified direct-comparable purchasing/customer activity and explain its GCC/UAE relevance. One credible source can justify continued commercial investigation; two independent signals strengthen confidence, not a mandatory source quota. Record marketplace-associated geography honestly when buyer countries are undisclosed. Explicit international/global pools support a transfer hypothesis, not confirmed GCC purchases. A promising research case is not sample approval; apply the sample-entry checks separately.
 
 ### Source discovery and access limits
 
@@ -361,10 +410,15 @@ Apply these rules within the existing economics tables and stage budget; do not 
 - For each material input, distinguish an actual quote/observed value, published benchmark, defensible estimate, ILLUSTRATIVE placeholder or UNKNOWN. Record its source/date and applicability; estimates need a rationale, range and verification action. A provider tariff is not a negotiated quote. No source means no claimed industry standard; do not reuse fixed supplier costs, CAC, failure/return probabilities or warranty reserves as universal defaults. Review complaint shares are not return/defect probabilities.
 - Keep unsupported actual inputs UNKNOWN in the saved record. Clearly labelled ILLUSTRATIVE what-if values may explore exposure, but cannot replace missing facts or establish a most-likely base. Retain all three scenarios; when critical inputs lack a defensible planning basis, label the table ILLUSTRATIVE - ACTUAL ECONOMICS UNVERIFIED. Do not choose either cautious or optimistic guesses to force a decision.
 - When a critical quote or acquisition cost is missing, first show one useful conditional affordability threshold using the available price and explicit operating assumptions: maximum landed/supplier cost at a stated CAC, or affordable CAC at a stated landed cost. Use the same quantity, return/write-off and tax basis as the scenarios. State what is held fixed and whether the target is break-even or a user-approved contribution buffer. Independently calculated cost and CAC maxima cannot both be spent at once. If the other inputs cannot support even a conditional threshold, report NOT CALCULABLE and name the next required input.
-- Separate scenario outcome from economic readiness. With decision-changing unsupported inputs, actual economics remain PENDING / UNVERIFIED, not a confirmed economic FAIL. A negative illustrative base alone cannot justify DROP or a zero economics rating; a positive illustration cannot justify SAMPLE. Use RESEARCH MORE with a named quote/test action, or HOLD for an external timing/budget dependency. Credible evidence of nonviability for the selected offer/business model can justify DROP; all other critical rejection and SAMPLE gates still apply.
+- Separate scenario outcome, opportunity potential and sample readiness. With decision-changing unsupported inputs, actual economics remain PENDING / UNVERIFIED, not a confirmed economic FAIL. A negative illustrative base alone cannot justify NO or a zero economics rating; a positive illustration cannot approve a sample. The opportunity may be YES when its supported case merits a bounded quote request, or MAYBE when that case needs clarification; keep sample readiness PENDING for unresolved prerequisites. Credible evidence of nonviability for the defined offer/business model can justify NO. Name the useful quote/test or pause condition; do not invent a profitable wholesale price or relax any sample-entry gate.
+
+Within existing input/cost rows, check storage, warehouse preparation/labels, warranty/replacements and other channel-specific charges: mark each APPLICABLE, NOT APPLICABLE with a reason, or UNKNOWN. For applicable charges, record the billing unit (item, order or period), allocation basis and whether already included elsewhere. Do not allocate monthly costs using invented sales volumes, assume unverified costs are zero, or add a second allowance for costs already covered by fulfilment, landed cost or outcome losses. Keep this compact; no separate cost ledger or additional research quota.
+
+Below the existing P2-5 tables, use three short lines: **Scenario result:** contribution and the offer/purchasing route/channel it applies to; **Actual economics:** supported or PENDING / UNVERIFIED, with the decisive source or assumption; **Next action:** the quote, cost check or constraint that could change the result, with its owner. Explain supplier price versus landed cost using the displayed inputs, not new figures. A loss for retail purchasing does not establish a loss for an unquoted wholesale route, and an assumed wholesale discount is not evidence of profit. Keep contribution distinct from net profit and a break-even buying ceiling distinct from a profitable target. Do not add fresh scenarios for every alternative unless the separate comparison is requested.
 
 ``` text
 Calculation basis = per unit or per customer order; state which one is used.
+Order denominator = placed/acquired, delivered or retained orders; state which.
 
 If the customer-facing price includes VAT:
   Net revenue = gross customer price / (1 + VAT rate)
@@ -387,6 +441,7 @@ Contribution before advertising = net revenue
   - shipping subsidy
   - expected failed-delivery and reverse-logistics cost
   - payment collection fees
+  - other applicable variable/allocated operating costs not included above
 
 Contribution after advertising = contribution before advertising - CAC
 
@@ -440,18 +495,23 @@ use average order value when appropriate, and calculate CAC per acquired
 order. Compare order-level CAC with order-level contribution before
 advertising. Avoid double-counting any landed-cost component.
 
-Calculate one expected failed-delivery and reverse-logistics cost per
-order using the probability of failure and the applicable
-return-to-origin, reverse-shipping, refused-delivery, and handling
-charges. Include separate components only when they represent genuinely
-different costs. Keep payment collection fees separate.
+### Order outcomes and customer-paid shipping
 
-Use this explicit basis:
-`expected failed-delivery cost = probability of failure x loss per failed order`.
-Show the probability and the applicable loss components before including
-the result in contribution.
+Use one declared cohort/denominator for revenue, costs, outcome probabilities, CAC and break-even measures; default to a placed/acquired order. Explicitly convert delivered/retained-order figures before comparing them with acquisition spend. Failed delivery and delivered-then-returned outcomes must not overlap; convert conditional return rates to the chosen order basis.
+
+The contribution formula uses a successful retained-sale baseline, then adjusts for unsuccessful outcomes. For each outcome, calculate `expected loss = outcome probability x (baseline contribution before ads - outcome contribution before ads)`, before applying any expected-loss allowances to either contribution. Include revenue actually retained after refunds/non-payment, non-refunded fees, stock recovery/write-off and actual transport/handling. Recover usable returned stock on its declared cost basis, not as assumed future sales revenue. Do not charge full product cost again for recoverable stock or count a refund/lost sale twice. If instead using outcome-weighted net revenue and actual costs, omit the baseline loss deductions; the two methods must reconcile, not be combined.
+
+Retain `expected failed-delivery cost = probability of failure x loss per failed order`, with loss defined as the incremental contribution shortfall above, not only reverse freight. Show probabilities and loss components, including RTO/refusal/handling charges where applicable. Keep collection fees separate and count every charge once.
 
 Confirm whether an RTO tariff is additional to outbound delivery or the total charge for the failed shipment. If unclear, show the conditional cost treatment and request clarification; do not silently charge outbound twice or assume return transport is free.
+
+Define shipping subsidy as actual outbound delivery cost minus customer shipping receipts on the applicable net-of-tax basis, with receipts excluded from net revenue. Alternatively, include receipts in net revenue and deduct full delivery cost. State the chosen treatment and apply it consistently to outcomes, fees and scenarios; never count receipts twice or assume buyer-paid delivery covers the cost. Returned/refunded shipping receipts follow the outcome treatment above.
+
+### Calculation checks and cash feasibility
+
+Use spreadsheet formulas or code when available; otherwise disclose manual calculation and cross-check it. Reconcile landed-cost components, revenue/delivery treatment, outcome losses, contribution, break-even CAC/ROAS and conditional buying ceilings on the same basis. Retain intermediate precision and round display values only; a missing critical input is not zero. Reuse the saved baseline, not regenerated assumptions. On a rerun, identify changed inputs with old/new values and evidence/status, and reconcile their financial effects to the contribution change. Use a stated sequence for interacting changes; if scope/denominator changed, first reconcile to a comparable basis. Preserve earlier results and mark dependent figures STALE until recalculated. Keep unchanged reruns to a short confirmation.
+
+Add one short **Cash needed for next step:** line, using known sample/opening-MOQ outlay, inbound/import/tax cash and operating reserves until payouts, less documented credit where applicable. Identify overlapping amounts and timing; avoid counting landed components twice. Show a range or UNKNOWN with its dependency, and compare with the user's budget only when supplied. Keep recoverable VAT as cash tied up, not a permanent cost. This is feasibility context, not a full cash-flow report, a new quote-request gate or permission to spend; positive contribution does not prove affordability or eliminate loss risk.
 
 ### 6. Compliance, fulfilment, and rejection gates
 
@@ -467,7 +527,7 @@ Evaluate:
 Use **PASS**, **FAIL**, or **PENDING**, with an evidence reference and the
 stage when each check must pass. A critical FAIL overrides the score.
 An unresolved pre-sample safety, identity, legal-import or financial
-dependency blocks SAMPLE. Physical performance and later production QC
+dependency blocks sample readiness APPROVED. Physical performance and later production QC
 remain PENDING for Stage 3; they cannot be required to have passed before
 a sample exists. Supplier payment verification is due before payment.
 
@@ -501,7 +561,7 @@ source, range, sensitivity and later verification action disclosed.
 
 `Core coverage = SUPPORTED applicable core items / all applicable core items * 100`
 
-Keep the 80% minimum for SAMPLE and assess all six dimensions. Missing
+Keep the 80% minimum for sample readiness APPROVED and assess all six dimensions. Missing
 applicable core items stay in the denominator; N/A requires a reason.
 Critical entry checks below must pass even if coverage exceeds 80%.
 
@@ -523,48 +583,59 @@ Use intermediate ratings with a brief evidence-based reason. Unknown is UNKNOWN,
 
 Label the commercial total PROVISIONAL for material unresolved inputs. A high /80 score does not compensate for missing buying activity, an indefensible UAE opportunity or any failed critical gate. Core coverage is a separate percentage, not the /80 commercial denominator.
 
-Keep overall commercial confidence separate: A requires current corroborated evidence with no material unresolved commercial gap; B supports a bounded sample with disclosed, manageable limitations; C means material indirect/stale/inferred dependencies needing more work. Buying-evidence confidence concerns its stated scope; overall confidence also covers sourcing, economics and UAE transfer. One public source or missing buyer-residency metadata does not automatically force C; explain the actual decision risk. ENCOURAGING traction with LOW evidence confidence can justify research, but is not by itself enough for SAMPLE. Missing GCC UGC is not a demand penalty.
+Keep overall commercial confidence separate: A requires current corroborated evidence with no material unresolved commercial gap; B supports a bounded sample with disclosed, manageable limitations; C means material indirect/stale/inferred dependencies needing more work. Buying-evidence confidence concerns its stated scope; overall confidence also covers sourcing, economics and UAE transfer. One public source or missing buyer-residency metadata does not automatically force C; explain the actual decision risk. ENCOURAGING traction with LOW evidence confidence can justify research, but is not by itself enough for sample approval. Missing GCC UGC is not a demand penalty.
 
 ### Decision rules
 
-- **SAMPLE:** core coverage >=80%, all four commercial dimensions
-  assessable, a defensible D1/D2 market case, overall confidence A/B, and every sample-entry check below met.
-- **RESEARCH MORE:** a recoverable, decision-changing evidence gap
-  remains; name the gap and the next action. An access failure alone
-  does not force this result when the remaining sample case is adequate.
-- **HOLD:** viable possibility with a specific timing, budget, market or
-  execution dependency; state what would release the hold.
-- **DROP:** documented fundamental failure or nonviable economics;
-  cite the decisive evidence. Missing data alone is not a DROP reason.
+Record two separate fields at P2-7 and reuse them unchanged in summaries, Notes, state and both exports. Do not translate one field into the other.
 
-For SAMPLE, explicitly verify: established product identity; D1/D2 traction evidence,
+**Opportunity verdict: YES / MAYBE / NO** answers whether the defined opportunity merits further effort, not whether profit is proven or a sample may be purchased:
+
+- **YES - PURSUE:** supported buying/customer-activity evidence, a clear customer problem and GCC/UAE relevance, a credible sourcing/inquiry route and a defensible offer or validation case justify one bounded next action, normally a supplier quote. Explain any conditional affordability target and why investigating it is reasonable; if a target is not calculable, name the cost/term question rather than inventing one. Missing private quotes or CAC alone do not force MAYBE. A distributor listing does not prove affordable terms, and a wish for a large discount is not a supported case. No known decisive blocker or unresolved credible serious safety concern may be hidden under YES.
+- **MAYBE - CLARIFY:** mixed evidence or a named material uncertainty prevents prioritizing the opportunity. State the one useful check/request and what result would change the verdict; do not use MAYBE merely to mean average, to demand inaccessible private dashboards, or to repeat completed browsing. A credible unresolved serious safety concern requires investigation and blocks sample approval.
+- **NO - DO NOT PURSUE:** a documented fundamental failure, supported nonviability of the defined offer/route, or a stated business constraint makes further effort unjustified. Cite the decisive evidence or constraint and name its scope; do not claim market failure when the reason is budget or user priorities. Missing data, low visible competition, high competition alone, a single ordinary complaint or an unsupported illustrative loss is not sufficient for NO.
+
+Assess exact-model review relevance, credibility, severity and recurring patterns. A substantiated unacceptable safety issue can justify NO without waiting for many complaints; an isolated or unverified allegation is not automatically proof. Strong competition can corroborate buying activity; assess achievable differentiation and economics rather than rejecting on seller counts. Historical, comparable and regional evidence retain their limits. No score threshold automatically awards the opportunity verdict, and the sample-stage 80% coverage / A-B confidence requirements are not prerequisites for a worthwhile information request. Unknown scores stay unknown, not zero or invented positives.
+
+**Sample readiness: APPROVED / PENDING / BLOCKED / NOT ASSESSED** answers whether the separate sample-stage entry requirements are met:
+
+- **APPROVED:** opportunity YES, core coverage >=80%, all four commercial dimensions assessable, a defensible D1/D2 market case, overall confidence A/B and every sample-entry check below met. This authorizes entry to Stage 3 validation only, not supplier contact, payment, inventory or launch.
+- **PENDING:** one or more potentially resolvable prerequisites are missing; list them and their owner/timing. YES with PENDING is valid and often means obtain supplier terms first. MAYBE cannot have APPROVED readiness.
+- **BLOCKED:** a confirmed critical failure or unresolved credible serious safety concern prevents progression; name the evidence and release condition, if one exists. A final NO cannot carry APPROVED readiness.
+- **NOT ASSESSED:** the sample-entry checks have not been performed, including skipped work after an early NO. It is not approval.
+
+Lead with the opportunity verdict and one-sentence reason, then sample readiness and the exact next action. Name product/reference, intended sourced offer, purchasing route and channel. Do not turn one supplier refusal or retail-route loss into rejection of all possible supply, or preserve a YES indefinitely on an imaginary discount. A user pause can leave the supported potential verdict unchanged; record the pause and resumption condition separately. Inquiry recommendations never authorize contact or override sample gates.
+
+Store both fields as a new dated assessment with supporting references and decision scope; preserve earlier values/history and the existing state protocol. Legacy SAMPLE / RESEARCH MORE / HOLD / DROP codes remain historical, not the new opportunity verdict. Never automatically map legacy SAMPLE or an upstream screening YES to current YES plus sample readiness APPROVED. If old records lack the two-field assessment, report NOT REASSESSED and request/perform an authorized targeted P2-7 reassessment before a new-format export or Stage 3 handoff; do not restart the research or rewrite past rows.
+
+For sample readiness APPROVED, explicitly verify: established product identity; D1/D2 traction evidence,
 source/geographic limits and UAE relevance/validation plan; S1/S2 relevant supplier/specification and price basis; U1 relevant
 demonstration; E1-E4 credible economics with positive base-case contribution
 after a stated plausible CAC; R1-R3 sample-stage requirements; no critical
 pre-sample gate FAIL or unresolved blocker. Explain any missing noncritical
 core item and the Stage 3 action to resolve it. Global UGC can satisfy U1
-but cannot satisfy D2 alone. A single listing plus global views cannot pass SAMPLE. A promising traction label or unknown buyer country alone neither approves nor vetoes SAMPLE; assess the supported market case, material uncertainty and all remaining entry checks.
-Regional-only buying evidence can support a bounded SAMPLE for physical validation
+but cannot satisfy D2 alone. A single listing plus global views cannot approve sample readiness. A promising traction label or unknown buyer country alone neither approves nor vetoes sample readiness; assess the supported market case, material uncertainty and all remaining entry checks.
+Regional-only buying evidence can support bounded sample approval for physical validation
 when all entry gates pass, UAE fit is defensible and a concrete UAE demand check
 is recorded. This is not UAE launch approval. Confirmed UAE incompatibility or an
-unresolved material transfer/safety/economic blocker requires HOLD, RESEARCH MORE
-or DROP as appropriate. Carry the UAE validation dependencies to Stage 3 and
+unresolved material transfer/safety/economic blocker prevents sample readiness APPROVED;
+assess opportunity potential separately. Carry the UAE validation dependencies to Stage 3 and
 resolve them before a UAE commercial pilot; never relabel regional sales as UAE proof.
 
 Do not require all downside scenarios to be profitable; disclose loss
 exposure, the sample budget and the evidence needed to test the assumptions.
 If a plausible input range reverses the base-case decision and no credible
-planning basis resolves it, use RESEARCH MORE. State the main price/CAC/
+planning basis resolves it, keep sample readiness PENDING. State the main price/CAC/
 shipping/return sensitivity rather than hiding it in an optimistic total.
 
-SAMPLE means proceed to Stage 3 supplier and sample validation. Payment
+Only YES with sample readiness APPROVED proceeds to Stage 3 supplier and sample validation. Payment
 verification, physical tests, pilot-order approval and shipment release
 occur at their relevant Stage 3 gates. GO is reserved for a controlled
 pilot after validation, never unrestricted inventory purchasing.
 
 ## Output A: individual research dossier
 
-Publish these findings across the assigned P2-1 through P2-7 stages under the stage budgets above. Together they form the dossier; do not reprint them all at the end. The executive/final commercial decision belongs to P2-7. Keep an index to actual stage/source records for export and handoff. If the user requests one consolidated report, produce it as a separate requested output using those records. Never call an unfinished dossier complete or approve SAMPLE from it.
+Publish these findings across the assigned P2-1 through P2-7 stages under the stage budgets above. Together they form the dossier; do not reprint them all at the end. The executive/final opportunity verdict and separate sample readiness belong to P2-7. Keep an index to actual stage/source records for export and handoff. If the user requests one consolidated report, produce it as a separate requested output using those records. Never call an unfinished dossier complete or approve a sample from it.
 
 1.  Product ID, actual entry route and original screening or Prompt 2A promotion record.
 2.  Executive decision and one-sentence reason.
@@ -579,7 +650,7 @@ Publish these findings across the assigned P2-1 through P2-7 stages under the st
 10. Four-dimension commercial score out of 80, separate qualitative traction/evidence confidence, overall confidence, core item-by-item coverage, UAE validation and creative assessment. Preserve historical scores/versions separately.
 11. PASS, FAIL, or PENDING rejection gates.
 12. Risks and missing evidence.
-13. Prompt 2 decision: SAMPLE, RESEARCH MORE, HOLD, or DROP.
+13. Opportunity verdict: YES / MAYBE / NO, with its reason and scope; separate sample readiness: APPROVED / PENDING / BLOCKED / NOT ASSESSED.
 14. Next action, owner, evidence required, and deadline.
 15. **Potential Competitor Opportunity (optional):** only if an
     unusually interesting alternative naturally surfaced during the
@@ -619,8 +690,12 @@ At P2-8, reopen the latest validated state or supplied portable stage/source rec
 | UGC Video/Post Link            | Direct UGC links with evidence type: exact, similar, category, or trend             |
 | UGC Views / Engagement         | Metrics, engagement rate when calculable, sample size, and missing fields           |
 | Trend / Demand                 | Observed traction label/facts, current/historical and country/model scope, evidence confidence, UAE validation status/plan; marketplace-associated/global evidence labelled separately |
-| Research Decision              | SAMPLE, RESEARCH MORE, HOLD, or DROP                                                |
+| Research Decision              | Opportunity YES / MAYBE / NO first, plus separate sample readiness and decisive reason; apply the two-field decision contract below |
 | Notes                          | Compact summary using the labels below                                              |
+
+### Decision reporting for both exports
+
+In the unchanged Research Decision cell, use `YES - PURSUE; Sample readiness: PENDING - [named prerequisite]`, or the corresponding supported verdict/readiness. Generate this value once for both orientations. Put the same two fields and exact next action in Notes under DECISION / NEXT; do not add a twelfth column or silently replace potential with readiness. YES alone never authorizes Stage 3. Legacy decisions require the reassessment rules above, not a formatting conversion.
 
 ### Link display for both exports
 
@@ -638,7 +713,7 @@ Use the same Product Cost cell text in Outputs B/C, without extra columns or new
 - Supplier: identify the purchase subject. For branded resale, give the exact branded candidate's wholesale/purchase price/status, or UNKNOWN / QUOTE REQUIRED. For an approved OEM route, give the selected OEM model/offer's own price/status, explicitly labelled OEM rather than branded wholesale. Keep other captured OEM options separately labelled as unselected leads; they are not the selected input or quality proof. An inspected advertised price is not a confirmed quotation; inaccessible/snippet-only offers remain UNVERIFIED.
 - Landed: a separate supported amount for the named purchase subject or explicitly labelled ESTIMATE with its component basis; otherwise UNKNOWN with the missing inbound components. A supplier unit price does not verify landed cost. Do not demand a single all-inclusive supplier quote, invent a total or treat missing components as zero.
 - Preserve each offer's supplier/source ID, specification match, MOQ/price tier, original currency, sourced conversion/date and shipping/tax inclusions in the existing records and concise Notes. Combine supplier prices only on a comparable specification, quantity and cost basis; otherwise list them separately. If USD conversion is unavailable, retain the captured original amount/currency and label conversion pending.
-- Keep illustrative buying targets and break-even ceilings separately labelled in economics/Notes, not as supplier offers. Never silently use the retail reference or a convenient OEM range endpoint as the numerical procurement input; retain the explicitly selected purchase route, product/offer and scenario basis. These labels do not establish profitability or SAMPLE readiness or change any approval gate.
+- Keep illustrative buying targets and break-even ceilings separately labelled in economics/Notes, not as supplier offers. Never silently use the retail reference or a convenient OEM range endpoint as the numerical procurement input; retain the explicitly selected purchase route, product/offer and scenario basis. These labels do not establish profitability or sample readiness or change any approval gate.
 
 Cell structure: `Retail: [reference amount/status, source ID]; Supplier: [purchase subject/model and amount/status; unselected comparable offer if captured, source ID]; Landed: [purchase subject and amount/basis/status].` Keep all three labels, mark each missing value separately, and reuse the existing evidence without inventing prices or new sourcing work. Store amounts/bases separately in state; this mixed text cell is not a numerical model input. Preserve prior exported values and change reasons in history; no automatic retrospective workbook rewrite.
 
@@ -665,7 +740,7 @@ The Markdown template below defines the columns only, not a requirement to repea
 ``` text
 | Product Name | Category | Competitor/Product Link | Supplier Link | Product Cost (USD) | Competitor Selling Price (USD) | UGC Video/Post Link | UGC Views / Engagement | Trend / Demand | Research Decision | Notes |
 |---|---|---|---|---:|---:|---|---|---|---|---|
-| P-000 - Product name |  |  |  |  |  |  |  |  | SAMPLE / RESEARCH MORE / HOLD / DROP |  |
+| P-000 - Product name |  |  |  |  |  |  |  |  | YES / MAYBE / NO; Sample readiness: APPROVED / PENDING / BLOCKED / NOT ASSESSED |  |
 ```
 
 ### Mandatory content parity between Outputs B and C
@@ -685,14 +760,14 @@ Keep the P2-8 chat response budget and publish both full tables in the HTML rath
 
 ## Handoff to Prompt 3
 
-Only a product with the Prompt 2 decision **SAMPLE** can enter:
+Only a product with opportunity verdict **YES** and separate **Sample readiness: APPROVED**, supported by the complete current sample-entry checks, can enter:
 
 [Stage-3-Supplier-and-Sample-Validation.md](Stage-3-Supplier-and-Sample-Validation.md)
 
 Pass forward:
 
 - Product ID and actual entry record; never synthesize a missing screening row.
-- Latest validated research-state file or complete portable Prompt 2 stage/source records (the dossier), final decision and complete vertical table in the HTML export or text fallback. Reopen the saved record before handoff; stage labels alone are insufficient.
+- Latest validated research-state file or complete portable Prompt 2 stage/source records (the dossier), both dated decision fields with their gate evidence and complete vertical table in the HTML export or text fallback. Reopen the saved record before handoff; YES, legacy SAMPLE or stage labels alone are insufficient.
 - Complete horizontal update row in the same HTML export or text fallback.
 - Supplier shortlist and unanswered supplier questions; for an OEM route, the approved intended model/offer, specification differences/proposed improvements, price basis and immutable retail-reference link. Physical testing must validate that sourced model, not the reference brand.
 - Economic assumptions and break-even CAC/ROAS.
