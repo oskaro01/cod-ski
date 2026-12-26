@@ -4,6 +4,7 @@
 
 - To discover new products from customer problems, use [Organic-First Product Discovery](<./[prod]uct [res]earch procedure/GCC-Organic-First-Product-Discovery.md>) on its own. Attach that file and any budget, preferences or exclusion history; no supplied product list is required. It runs DISCOVER (up to five leads) > CHECK (up to two per reply) > REPORT (one strongest prospect), pausing for CONTINUE. Later supplier replies use REASSESS [opportunity ID].
 - To evaluate a list you already have, use the [15-product Quick Inquiry Screen](<./[prod]uct [res]earch procedure/GCC-15-Product-Quick-Inquiry-Screen.md>) instead. Do not automatically run both entry routes.
+- For raw discovery specifically within Abu Dhabi Store's existing categories, use [Store-scoped Stage 0.1](<./[prod]uct [res]earch procedure/ADS-Stage-0.1-Store-Scoped-Product-Discovery.md>) instead of broad Stage 0.1. Attach this standalone file and any existing store-pool log/catalog export; no initial product list or original Stage 0.1 attachment is required. It searches external GCC sources within the declared scope, up to 15 new candidates per execution and 100 cumulative. Pass its eleven-column log, channel ledger and checkpoint into the normal 0.2/0.3 route, preserving ADS100 IDs and catalog-check limitations. Do not run both discovery versions automatically.
 
 The organic route's Level 1 means inquiry-qualified; Level 2 means supplier-supported commercial terms justify priority for deep research, not proven profit or sample approval. After user selection, pass the actual product URL, evidence and supplier replies/gaps into Individual Prompt 2. Level 1 can enter earlier through explicit user approval; no prior 1B YES is invented. The broader discovery pipeline below remains another available route.
 
@@ -93,6 +94,7 @@ Only Prompt 2's final presentation changes: P2-8 now delivers one validated, lin
 |---|---:|---|
 | Organic-First Discovery | Preferences/history, not a required product list; up to 5 new leads, CHECK up to 2 per reply, final report for 1 | Discover through organic problems, GCC buying evidence and a practical supply route; later reassess supplier responses |
 | Stage 0.1 - Raw Discovery | Up to 15 new products | Discover raw product opportunities; build toward a cumulative list of 100 |
+| Stage 0.1 - Abu Dhabi Store-scoped alternative | No required product list; up to 15 new products per execution, 100 cumulative | Use the shop's category brief to discover external GCC opportunities; replaces broad 0.1, not later stages |
 | Stage 0.2 - Quality Filtering | Up to 5 in the group; research up to 2 per response | Collect quality evidence, then score and route the group |
 | Stage 0.3 - Commercial Pre-Screening | Up to 5 in the group; research up to 2 per response | Market evidence, feasibility evidence, then group scoring and selection |
 | Prompt 1A - Candidate Verification | Up to 5 products | Verify and prepare the strongest candidates for full screening |

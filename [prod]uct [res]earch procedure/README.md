@@ -28,6 +28,10 @@ Identity > Market/reviews > Demand/UGC > Suppliers > Economics/risks
 
 When requested after P2-5, use the [Sourcing Route and Channel Viability Check](optional-tools/[Sourcing]-Route-and-Channel-Viability-Check.md) before P2-6. It reuses supplier/economics records to compare up to four relevant combinations in at most 500 words, not another full research stage. Ordinary CONTINUE still goes directly to P2-6. P2-4 accounts for all seven purchasing routes with explicit applicability, coverage and findings; applicable routes need an actual check/attempt, not an assumed supplier label. A supplier inquiry lead is not a confirmed wholesale offer. Selected models/channels, detailed scenarios, save points and purchase/sample approval gates remain protected.
 
+## Choose Stage 0.1
+
+Use the original broad Stage 0.1 for open-category discovery, or [Abu Dhabi Store-scoped Stage 0.1](ADS-Stage-0.1-Store-Scoped-Product-Discovery.md) to search external GCC sources only within the shop's declared categories. Choose one, not both in sequence. The store-scoped file is self-contained: attach it alone for discovery, plus any existing store-pool log or catalog export. It retains eight channels, up to 15 new candidates per execution, 100 cumulative and the same eleven-column handoff. Store fit/catalog-check notes use existing fields; pending checks never prove an item is new. New store pools use ADS100 IDs, which later stages preserve. Both routes feed the existing 0.2/0.3 workflow; later prompts are unchanged.
+
 ## Connected stage runs
 
 For new problem-led candidates, use [Organic-First Product Discovery](GCC-Organic-First-Product-Discovery.md) as a self-contained alternative entry point. The workspace v1.2 preserves the supplied v1.1 three-circle method and inquiry/sourcing qualification levels, adding explicit pauses, response budgets, saved records and dated currency conversions. No initial product list is required: discover up to five leads, check up to two per reply and report one strongest prospect. Reply CONTINUE for the next unit; provide supplier responses with REASSESS [opportunity ID]. Level 1 supports an inquiry, Level 2 prioritizes deep research, and neither approves purchase. A user-selected Level 1 candidate may still enter Prompt 2 with its actual evidence and gaps. Do not automatically combine this route with Quick Inquiry or the full discovery chain.
@@ -63,6 +67,7 @@ The following table lists the underlying methods, which can also be run separate
 |---|---|---|---|
 | Organic-first discovery | `GCC-Organic-First-Product-Discovery.md` | User-supplied v1.1; workspace v1.2 | Up to 5 organic-led seeds; CHECK up to 2 per response; REPORT 1 prospect; REASSESS only on supplied updates |
 | 0.1 | `GCC-Stage-0.1-100-Product-Raw-Discovery-v2.0.md` | v2.1 | Up to 15 new candidates; 100 cumulative |
+| 0.1 store-scoped alternative | `ADS-Stage-0.1-Store-Scoped-Product-Discovery.md` | v1.0; category-scoped copy of workspace Stage 0.1 v2.1 | Same limits; existing shop categories only, external GCC discovery, separate ADS100 pool |
 | 0.2 | `GCC-Stage-0.2-Quality-Filtering-100-to-50-60-v1.2.md` | v1.3; staged execution | Group up to 5; evidence up to 2 per response, then group decisions |
 | 0.3 | `GCC-Stage-0.3-Commercial-Pre-Screening-50-60-to-20-30-v1.1.md` | v1.2; staged execution | Group up to 5; market/feasibility units up to 2 per response, then group decisions |
 | 1A | `GCC-UGC-Prompt-1A-Candidate-Verification-and-Screening-Preparation-FINAL.md` | v1.1 | Up to 5 selected or explicitly promoted reserve candidates |
