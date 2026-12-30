@@ -1,0 +1,27 @@
+{
+  "viewports": [],
+  "print": {
+    "width": 793.6875,
+    "height": 1092.28125,
+    "sections": [
+      {
+        "heading": "EXPERIENCE",
+        "bottom": 556.09375
+      },
+      {
+        "heading": "SELECTED PROJECT WORK",
+        "bottom": 795.1875
+      },
+      {
+        "heading": "AD CREATIVE, SEO & CAMPAIGN PLANNING",
+        "bottom": 946.296875
+      },
+      {
+        "heading": "PUBLICATION",
+        "bottom": 1070.28125
+      }
+    ]
+  },
+  "pdfPages": 1,
+  "pdfBytes": 2269501
+}
